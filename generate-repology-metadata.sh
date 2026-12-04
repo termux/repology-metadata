@@ -123,7 +123,8 @@ check_package() {
 
 	echo "  {"
 	print_json_element "name" "${TERMUX_PKG_REPOLOGY_METADATA_NAME:-${pkg}}"
-	print_json_element "version" "${TERMUX_PKG_REPOLOGY_METADATA_VERSION:-${TERMUX_PKG_VERSION}}"
+	local version=${TERMUX_PKG_REPOLOGY_METADATA_VERSION:-${TERMUX_PKG_VERSION}}
+	print_json_element "version" "${version##*+really}"
 	print_json_element "description" "$TERMUX_PKG_DESCRIPTION"
 	print_json_element "homepage" "$TERMUX_PKG_HOMEPAGE"
 
