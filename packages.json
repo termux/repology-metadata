@@ -3752,12 +3752,14 @@
     "version": "0.23.0",
     "description": "Audit Cargo.lock for crates with security vulnerabilities reported to the RustSec Advisory Database",
     "homepage": "https://rustsec.org",
-    "depends": [],
+    "depends": [
+      "ca-certificates"
+    ],
     "srcurl": "https://github.com/rustsec/rustsec/archive/refs/tags/cargo-audit/v0.23.0.tar.gz",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux/termux-packages/tree/6de18e13f2/packages/cargo-audit",
-    "package_recipe_url": "https://github.com/termux/termux-packages/blob/6de18e13f2/packages/cargo-audit/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/6de18e13f2/packages/cargo-audit/build.sh",
+    "package_sources_url": "https://github.com/termux/termux-packages/tree/cb74cc10ed/packages/cargo-audit",
+    "package_recipe_url": "https://github.com/termux/termux-packages/blob/cb74cc10ed/packages/cargo-audit/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/cb74cc10ed/packages/cargo-audit/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": true
@@ -7294,16 +7296,16 @@
   },
   {
     "name": "dotnet-host",
-    "version": "10.0",
+    "version": "11.0",
     "description": "A metapackage for .NET Host",
     "homepage": "https://dotnet.microsoft.com/en-us/",
     "depends": [
-      "dotnet-host-10.0"
+      "dotnet-host-11.0"
     ],
-    "maintainer": "@truboxl",
-    "package_sources_url": "https://github.com/termux/termux-packages/tree/71c92ae61f/packages/dotnet-host",
-    "package_recipe_url": "https://github.com/termux/termux-packages/blob/71c92ae61f/packages/dotnet-host/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/71c92ae61f/packages/dotnet-host/build.sh",
+    "maintainer": "@termux",
+    "package_sources_url": "https://github.com/termux/termux-packages/tree/cb9a999efa/packages/dotnet-host",
+    "package_recipe_url": "https://github.com/termux/termux-packages/blob/cb9a999efa/packages/dotnet-host/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/cb9a999efa/packages/dotnet-host/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": false
@@ -7360,6 +7362,59 @@
       "https://raw.githubusercontent.com/termux/termux-packages/8d52c3057b/packages/dotnet10.0/0018-no-xplat-eventsource-on-linux-bionic.patch",
       "https://raw.githubusercontent.com/termux/termux-packages/8d52c3057b/packages/dotnet10.0/0019-system-native-ioctl-check-on-bionic.patch",
       "https://raw.githubusercontent.com/termux/termux-packages/8d52c3057b/packages/dotnet10.0/0020-single-file-native-libs-on-linux-bionic.patch"
+    ],
+    "auto_updated": true
+  },
+  {
+    "name": "dotnet11.0",
+    "version": "11.0.0",
+    "description": ".NET 11.0",
+    "homepage": "https://dotnet.microsoft.com/en-us/",
+    "depends": [],
+    "srcurl": "git+https://github.com/dotnet/dotnet",
+    "maintainer": "@termux",
+    "package_sources_url": "https://github.com/termux/termux-packages/tree/cb9a999efa/packages/dotnet11.0",
+    "package_recipe_url": "https://github.com/termux/termux-packages/blob/cb9a999efa/packages/dotnet11.0/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/cb9a999efa/packages/dotnet11.0/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux/termux-packages/blob/cb9a999efa/packages/dotnet11.0/0001-build-all-libs.patch",
+      "https://github.com/termux/termux-packages/blob/cb9a999efa/packages/dotnet11.0/0002-define-memfd_create.patch",
+      "https://github.com/termux/termux-packages/blob/cb9a999efa/packages/dotnet11.0/0003-runtime-src-native-libs-System.IO.Compression.Native.patch",
+      "https://github.com/termux/termux-packages/blob/cb9a999efa/packages/dotnet11.0/0004-disable-lttng-fatal-error.patch",
+      "https://github.com/termux/termux-packages/blob/cb9a999efa/packages/dotnet11.0/0005-runtime-src-native-libs-System.Security.Cryptography.Native-opensslshim.c.patch",
+      "https://github.com/termux/termux-packages/blob/cb9a999efa/packages/dotnet11.0/0006-runtime-eng-common-cross-toolchain.cmake.patch",
+      "https://github.com/termux/termux-packages/blob/cb9a999efa/packages/dotnet11.0/0007-set-TargetsLinuxBionic-from-TargetRid.patch",
+      "https://github.com/termux/termux-packages/blob/cb9a999efa/packages/dotnet11.0/0008-add-prebuilt-baseline-for-mono-llvm.patch",
+      "https://github.com/termux/termux-packages/blob/cb9a999efa/packages/dotnet11.0/0011-fix-paths.patch",
+      "https://github.com/termux/termux-packages/blob/cb9a999efa/packages/dotnet11.0/0012-runtime-fix-runpath-issues.patch",
+      "https://github.com/termux/termux-packages/blob/cb9a999efa/packages/dotnet11.0/0013-coreclr-android-link-fixes.patch",
+      "https://github.com/termux/termux-packages/blob/cb9a999efa/packages/dotnet11.0/0014-bundle-coreclr-runtime-pack-for-linux-bionic.patch",
+      "https://github.com/termux/termux-packages/blob/cb9a999efa/packages/dotnet11.0/0015-dont-leak-cross-env-into-host-builds.patch",
+      "https://github.com/termux/termux-packages/blob/cb9a999efa/packages/dotnet11.0/0016-sdk-no-nativeaot-or-crossgen-on-linux-bionic.patch",
+      "https://github.com/termux/termux-packages/blob/cb9a999efa/packages/dotnet11.0/0018-no-xplat-eventsource-on-linux-bionic.patch",
+      "https://github.com/termux/termux-packages/blob/cb9a999efa/packages/dotnet11.0/0019-system-native-ioctl-check-on-bionic.patch",
+      "https://github.com/termux/termux-packages/blob/cb9a999efa/packages/dotnet11.0/0020-aspnetcore-tools-without-nativeaot-on-linux-bionic.patch",
+      "https://github.com/termux/termux-packages/blob/cb9a999efa/packages/dotnet11.0/0021-single-file-native-libs-on-linux-bionic.patch"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux/termux-packages/cb9a999efa/packages/dotnet11.0/0001-build-all-libs.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/cb9a999efa/packages/dotnet11.0/0002-define-memfd_create.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/cb9a999efa/packages/dotnet11.0/0003-runtime-src-native-libs-System.IO.Compression.Native.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/cb9a999efa/packages/dotnet11.0/0004-disable-lttng-fatal-error.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/cb9a999efa/packages/dotnet11.0/0005-runtime-src-native-libs-System.Security.Cryptography.Native-opensslshim.c.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/cb9a999efa/packages/dotnet11.0/0006-runtime-eng-common-cross-toolchain.cmake.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/cb9a999efa/packages/dotnet11.0/0007-set-TargetsLinuxBionic-from-TargetRid.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/cb9a999efa/packages/dotnet11.0/0008-add-prebuilt-baseline-for-mono-llvm.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/cb9a999efa/packages/dotnet11.0/0011-fix-paths.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/cb9a999efa/packages/dotnet11.0/0012-runtime-fix-runpath-issues.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/cb9a999efa/packages/dotnet11.0/0013-coreclr-android-link-fixes.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/cb9a999efa/packages/dotnet11.0/0014-bundle-coreclr-runtime-pack-for-linux-bionic.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/cb9a999efa/packages/dotnet11.0/0015-dont-leak-cross-env-into-host-builds.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/cb9a999efa/packages/dotnet11.0/0016-sdk-no-nativeaot-or-crossgen-on-linux-bionic.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/cb9a999efa/packages/dotnet11.0/0018-no-xplat-eventsource-on-linux-bionic.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/cb9a999efa/packages/dotnet11.0/0019-system-native-ioctl-check-on-bionic.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/cb9a999efa/packages/dotnet11.0/0020-aspnetcore-tools-without-nativeaot-on-linux-bionic.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/cb9a999efa/packages/dotnet11.0/0021-single-file-native-libs-on-linux-bionic.patch"
     ],
     "auto_updated": true
   },
@@ -15316,20 +15371,20 @@
     ],
     "srcurl": "https://github.com/java-native-access/jna/archive/refs/tags/5.19.1.tar.gz",
     "maintainer": "@CosmyBeyondStars",
-    "package_sources_url": "https://github.com/termux/termux-packages/tree/e735b3bcf2/packages/jna",
-    "package_recipe_url": "https://github.com/termux/termux-packages/blob/e735b3bcf2/packages/jna/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/e735b3bcf2/packages/jna/build.sh",
+    "package_sources_url": "https://github.com/termux/termux-packages/tree/60d66fa123/packages/jna",
+    "package_recipe_url": "https://github.com/termux/termux-packages/blob/60d66fa123/packages/jna/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/packages/jna/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux/termux-packages/blob/e735b3bcf2/packages/jna/jna-disable-full-jar.patch",
-      "https://github.com/termux/termux-packages/blob/e735b3bcf2/packages/jna/jna-disable-native-jar.patch",
-      "https://github.com/termux/termux-packages/blob/e735b3bcf2/packages/jna/jna-native-ldflags.patch",
-      "https://github.com/termux/termux-packages/blob/e735b3bcf2/packages/jna/jna-use-system-library.patch"
+      "https://github.com/termux/termux-packages/blob/60d66fa123/packages/jna/jna-disable-full-jar.patch",
+      "https://github.com/termux/termux-packages/blob/60d66fa123/packages/jna/jna-disable-native-jar.patch",
+      "https://github.com/termux/termux-packages/blob/60d66fa123/packages/jna/jna-native-ldflags.patch",
+      "https://github.com/termux/termux-packages/blob/60d66fa123/packages/jna/jna-use-system-library.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux/termux-packages/e735b3bcf2/packages/jna/jna-disable-full-jar.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/e735b3bcf2/packages/jna/jna-disable-native-jar.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/e735b3bcf2/packages/jna/jna-native-ldflags.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/e735b3bcf2/packages/jna/jna-use-system-library.patch"
+      "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/packages/jna/jna-disable-full-jar.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/packages/jna/jna-disable-native-jar.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/packages/jna/jna-native-ldflags.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/packages/jna/jna-use-system-library.patch"
     ],
     "auto_updated": true
   },
@@ -17973,14 +18028,14 @@
     ],
     "srcurl": "git+https://github.com/duckdb/duckdb",
     "maintainer": "@termux",
-    "package_sources_url": "https://github.com/termux/termux-packages/tree/a4e7f3103e/packages/libduckdb",
-    "package_recipe_url": "https://github.com/termux/termux-packages/blob/a4e7f3103e/packages/libduckdb/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/a4e7f3103e/packages/libduckdb/build.sh",
+    "package_sources_url": "https://github.com/termux/termux-packages/tree/6aa11a940f/packages/libduckdb",
+    "package_recipe_url": "https://github.com/termux/termux-packages/blob/6aa11a940f/packages/libduckdb/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/6aa11a940f/packages/libduckdb/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux/termux-packages/blob/a4e7f3103e/packages/libduckdb/tools-shell-shell.c.patch"
+      "https://github.com/termux/termux-packages/blob/6aa11a940f/packages/libduckdb/tools-shell-shell.c.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux/termux-packages/a4e7f3103e/packages/libduckdb/tools-shell-shell.c.patch"
+      "https://raw.githubusercontent.com/termux/termux-packages/6aa11a940f/packages/libduckdb/tools-shell-shell.c.patch"
     ],
     "auto_updated": true
   },
@@ -26840,18 +26895,18 @@
     ],
     "srcurl": "https://github.com/LWJGL/lwjgl/archive/refs/tags/lwjgl2.9.3.tar.gz",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux/termux-packages/tree/24fd2cb67d/packages/lwjgl2",
-    "package_recipe_url": "https://github.com/termux/termux-packages/blob/24fd2cb67d/packages/lwjgl2/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/24fd2cb67d/packages/lwjgl2/build.sh",
+    "package_sources_url": "https://github.com/termux/termux-packages/tree/60d66fa123/packages/lwjgl2",
+    "package_recipe_url": "https://github.com/termux/termux-packages/blob/60d66fa123/packages/lwjgl2/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/packages/lwjgl2/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux/termux-packages/blob/24fd2cb67d/packages/lwjgl2/0001-generator-write-java-sources-directly.patch",
-      "https://github.com/termux/termux-packages/blob/24fd2cb67d/packages/lwjgl2/0002-memoryutilsun-drop-fieldaccessor.patch",
-      "https://github.com/termux/termux-packages/blob/24fd2cb67d/packages/lwjgl2/0003-display-drop-jawt.patch"
+      "https://github.com/termux/termux-packages/blob/60d66fa123/packages/lwjgl2/0001-generator-write-java-sources-directly.patch",
+      "https://github.com/termux/termux-packages/blob/60d66fa123/packages/lwjgl2/0002-memoryutilsun-drop-fieldaccessor.patch",
+      "https://github.com/termux/termux-packages/blob/60d66fa123/packages/lwjgl2/0003-display-drop-jawt.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux/termux-packages/24fd2cb67d/packages/lwjgl2/0001-generator-write-java-sources-directly.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/24fd2cb67d/packages/lwjgl2/0002-memoryutilsun-drop-fieldaccessor.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/24fd2cb67d/packages/lwjgl2/0003-display-drop-jawt.patch"
+      "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/packages/lwjgl2/0001-generator-write-java-sources-directly.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/packages/lwjgl2/0002-memoryutilsun-drop-fieldaccessor.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/packages/lwjgl2/0003-display-drop-jawt.patch"
     ],
     "auto_updated": false
   },
@@ -26873,50 +26928,50 @@
     ],
     "srcurl": "https://github.com/LWJGL/lwjgl3/archive/refs/tags/3.4.3.tar.gz",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux/termux-packages/tree/1560908863/packages/lwjgl3",
-    "package_recipe_url": "https://github.com/termux/termux-packages/blob/1560908863/packages/lwjgl3/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/1560908863/packages/lwjgl3/build.sh",
+    "package_sources_url": "https://github.com/termux/termux-packages/tree/60d66fa123/packages/lwjgl3",
+    "package_recipe_url": "https://github.com/termux/termux-packages/blob/60d66fa123/packages/lwjgl3/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/packages/lwjgl3/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux/termux-packages/blob/1560908863/packages/lwjgl3/patches/3.2.1/0001-libc-stdlib-static-inline-aligned-alloc.patch",
-      "https://github.com/termux/termux-packages/blob/1560908863/packages/lwjgl3/patches/3.2.1/0002-version-script-drop-wrap-memcpy.patch",
-      "https://github.com/termux/termux-packages/blob/1560908863/packages/lwjgl3/patches/3.2.1/0003-dyncall-arm32-callback-register-names.patch",
-      "https://github.com/termux/termux-packages/blob/1560908863/packages/lwjgl3/patches/3.2.1/0004-common-tools-static-inline-getenvdata.patch",
-      "https://github.com/termux/termux-packages/blob/1560908863/packages/lwjgl3/patches/3.2.1/0005-stdio-h.patch",
-      "https://github.com/termux/termux-packages/blob/1560908863/packages/lwjgl3/patches/3.2.2/0001-libc-stdlib-static-inline-aligned-alloc.patch",
-      "https://github.com/termux/termux-packages/blob/1560908863/packages/lwjgl3/patches/3.2.2/0002-version-script-drop-wrap-memcpy.patch",
-      "https://github.com/termux/termux-packages/blob/1560908863/packages/lwjgl3/patches/3.2.2/0003-dyncall-arm32-callback-register-names.patch",
-      "https://github.com/termux/termux-packages/blob/1560908863/packages/lwjgl3/patches/3.2.2/0004-common-tools-static-inline-getenvdata.patch",
-      "https://github.com/termux/termux-packages/blob/1560908863/packages/lwjgl3/patches/3.2.2/0005-stdio-h.patch",
-      "https://github.com/termux/termux-packages/blob/1560908863/packages/lwjgl3/patches/3.3.1/0001-libc-stdlib-static-inline-aligned-alloc.patch",
-      "https://github.com/termux/termux-packages/blob/1560908863/packages/lwjgl3/patches/3.3.1/0002-linux-uio-preadv2-pwritev2-api24.patch",
-      "https://github.com/termux/termux-packages/blob/1560908863/packages/lwjgl3/patches/3.3.1/0003-common-tools-static-inline-tlsgetenvdata.patch",
-      "https://github.com/termux/termux-packages/blob/1560908863/packages/lwjgl3/patches/3.3.2/0001-libc-stdlib-static-inline-aligned-alloc.patch",
-      "https://github.com/termux/termux-packages/blob/1560908863/packages/lwjgl3/patches/3.3.2/0002-common-tools-static-inline-tlsgetenvdata.patch",
-      "https://github.com/termux/termux-packages/blob/1560908863/packages/lwjgl3/patches/3.3.3/0001-libc-stdlib-static-inline-aligned-alloc.patch",
-      "https://github.com/termux/termux-packages/blob/1560908863/packages/lwjgl3/patches/3.3.3/0002-common-tools-static-inline-tlsgetenvdata.patch",
-      "https://github.com/termux/termux-packages/blob/1560908863/packages/lwjgl3/patches/3.3.6/0001-libc-stdlib-static-inline-aligned-alloc.patch",
-      "https://github.com/termux/termux-packages/blob/1560908863/packages/lwjgl3/patches/3.3.6/0002-common-tools-static-inline-tlsgetenvdata.patch"
+      "https://github.com/termux/termux-packages/blob/60d66fa123/packages/lwjgl3/patches/3.2.1/0001-libc-stdlib-static-inline-aligned-alloc.patch",
+      "https://github.com/termux/termux-packages/blob/60d66fa123/packages/lwjgl3/patches/3.2.1/0002-version-script-drop-wrap-memcpy.patch",
+      "https://github.com/termux/termux-packages/blob/60d66fa123/packages/lwjgl3/patches/3.2.1/0003-dyncall-arm32-callback-register-names.patch",
+      "https://github.com/termux/termux-packages/blob/60d66fa123/packages/lwjgl3/patches/3.2.1/0004-common-tools-static-inline-getenvdata.patch",
+      "https://github.com/termux/termux-packages/blob/60d66fa123/packages/lwjgl3/patches/3.2.1/0005-stdio-h.patch",
+      "https://github.com/termux/termux-packages/blob/60d66fa123/packages/lwjgl3/patches/3.2.2/0001-libc-stdlib-static-inline-aligned-alloc.patch",
+      "https://github.com/termux/termux-packages/blob/60d66fa123/packages/lwjgl3/patches/3.2.2/0002-version-script-drop-wrap-memcpy.patch",
+      "https://github.com/termux/termux-packages/blob/60d66fa123/packages/lwjgl3/patches/3.2.2/0003-dyncall-arm32-callback-register-names.patch",
+      "https://github.com/termux/termux-packages/blob/60d66fa123/packages/lwjgl3/patches/3.2.2/0004-common-tools-static-inline-getenvdata.patch",
+      "https://github.com/termux/termux-packages/blob/60d66fa123/packages/lwjgl3/patches/3.2.2/0005-stdio-h.patch",
+      "https://github.com/termux/termux-packages/blob/60d66fa123/packages/lwjgl3/patches/3.3.1/0001-libc-stdlib-static-inline-aligned-alloc.patch",
+      "https://github.com/termux/termux-packages/blob/60d66fa123/packages/lwjgl3/patches/3.3.1/0002-linux-uio-preadv2-pwritev2-api24.patch",
+      "https://github.com/termux/termux-packages/blob/60d66fa123/packages/lwjgl3/patches/3.3.1/0003-common-tools-static-inline-tlsgetenvdata.patch",
+      "https://github.com/termux/termux-packages/blob/60d66fa123/packages/lwjgl3/patches/3.3.2/0001-libc-stdlib-static-inline-aligned-alloc.patch",
+      "https://github.com/termux/termux-packages/blob/60d66fa123/packages/lwjgl3/patches/3.3.2/0002-common-tools-static-inline-tlsgetenvdata.patch",
+      "https://github.com/termux/termux-packages/blob/60d66fa123/packages/lwjgl3/patches/3.3.3/0001-libc-stdlib-static-inline-aligned-alloc.patch",
+      "https://github.com/termux/termux-packages/blob/60d66fa123/packages/lwjgl3/patches/3.3.3/0002-common-tools-static-inline-tlsgetenvdata.patch",
+      "https://github.com/termux/termux-packages/blob/60d66fa123/packages/lwjgl3/patches/3.3.6/0001-libc-stdlib-static-inline-aligned-alloc.patch",
+      "https://github.com/termux/termux-packages/blob/60d66fa123/packages/lwjgl3/patches/3.3.6/0002-common-tools-static-inline-tlsgetenvdata.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux/termux-packages/1560908863/packages/lwjgl3/patches/3.2.1/0001-libc-stdlib-static-inline-aligned-alloc.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/1560908863/packages/lwjgl3/patches/3.2.1/0002-version-script-drop-wrap-memcpy.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/1560908863/packages/lwjgl3/patches/3.2.1/0003-dyncall-arm32-callback-register-names.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/1560908863/packages/lwjgl3/patches/3.2.1/0004-common-tools-static-inline-getenvdata.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/1560908863/packages/lwjgl3/patches/3.2.1/0005-stdio-h.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/1560908863/packages/lwjgl3/patches/3.2.2/0001-libc-stdlib-static-inline-aligned-alloc.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/1560908863/packages/lwjgl3/patches/3.2.2/0002-version-script-drop-wrap-memcpy.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/1560908863/packages/lwjgl3/patches/3.2.2/0003-dyncall-arm32-callback-register-names.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/1560908863/packages/lwjgl3/patches/3.2.2/0004-common-tools-static-inline-getenvdata.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/1560908863/packages/lwjgl3/patches/3.2.2/0005-stdio-h.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/1560908863/packages/lwjgl3/patches/3.3.1/0001-libc-stdlib-static-inline-aligned-alloc.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/1560908863/packages/lwjgl3/patches/3.3.1/0002-linux-uio-preadv2-pwritev2-api24.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/1560908863/packages/lwjgl3/patches/3.3.1/0003-common-tools-static-inline-tlsgetenvdata.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/1560908863/packages/lwjgl3/patches/3.3.2/0001-libc-stdlib-static-inline-aligned-alloc.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/1560908863/packages/lwjgl3/patches/3.3.2/0002-common-tools-static-inline-tlsgetenvdata.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/1560908863/packages/lwjgl3/patches/3.3.3/0001-libc-stdlib-static-inline-aligned-alloc.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/1560908863/packages/lwjgl3/patches/3.3.3/0002-common-tools-static-inline-tlsgetenvdata.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/1560908863/packages/lwjgl3/patches/3.3.6/0001-libc-stdlib-static-inline-aligned-alloc.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/1560908863/packages/lwjgl3/patches/3.3.6/0002-common-tools-static-inline-tlsgetenvdata.patch"
+      "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/packages/lwjgl3/patches/3.2.1/0001-libc-stdlib-static-inline-aligned-alloc.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/packages/lwjgl3/patches/3.2.1/0002-version-script-drop-wrap-memcpy.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/packages/lwjgl3/patches/3.2.1/0003-dyncall-arm32-callback-register-names.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/packages/lwjgl3/patches/3.2.1/0004-common-tools-static-inline-getenvdata.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/packages/lwjgl3/patches/3.2.1/0005-stdio-h.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/packages/lwjgl3/patches/3.2.2/0001-libc-stdlib-static-inline-aligned-alloc.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/packages/lwjgl3/patches/3.2.2/0002-version-script-drop-wrap-memcpy.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/packages/lwjgl3/patches/3.2.2/0003-dyncall-arm32-callback-register-names.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/packages/lwjgl3/patches/3.2.2/0004-common-tools-static-inline-getenvdata.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/packages/lwjgl3/patches/3.2.2/0005-stdio-h.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/packages/lwjgl3/patches/3.3.1/0001-libc-stdlib-static-inline-aligned-alloc.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/packages/lwjgl3/patches/3.3.1/0002-linux-uio-preadv2-pwritev2-api24.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/packages/lwjgl3/patches/3.3.1/0003-common-tools-static-inline-tlsgetenvdata.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/packages/lwjgl3/patches/3.3.2/0001-libc-stdlib-static-inline-aligned-alloc.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/packages/lwjgl3/patches/3.3.2/0002-common-tools-static-inline-tlsgetenvdata.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/packages/lwjgl3/patches/3.3.3/0001-libc-stdlib-static-inline-aligned-alloc.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/packages/lwjgl3/patches/3.3.3/0002-common-tools-static-inline-tlsgetenvdata.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/packages/lwjgl3/patches/3.3.6/0001-libc-stdlib-static-inline-aligned-alloc.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/packages/lwjgl3/patches/3.3.6/0002-common-tools-static-inline-tlsgetenvdata.patch"
     ],
     "auto_updated": false
   },
@@ -32252,22 +32307,22 @@
     ],
     "srcurl": "https://github.com/kcat/openal-soft/archive/refs/tags/1.25.2.tar.gz",
     "maintainer": "@termux",
-    "package_sources_url": "https://github.com/termux/termux-packages/tree/1e86dcff4d/packages/openal-soft",
-    "package_recipe_url": "https://github.com/termux/termux-packages/blob/1e86dcff4d/packages/openal-soft/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/1e86dcff4d/packages/openal-soft/build.sh",
+    "package_sources_url": "https://github.com/termux/termux-packages/tree/60d66fa123/packages/openal-soft",
+    "package_recipe_url": "https://github.com/termux/termux-packages/blob/60d66fa123/packages/openal-soft/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/packages/openal-soft/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux/termux-packages/blob/1e86dcff4d/packages/openal-soft/alc-alconfig.cpp.patch",
-      "https://github.com/termux/termux-packages/blob/1e86dcff4d/packages/openal-soft/cherry-pick-681d049.patch",
-      "https://github.com/termux/termux-packages/blob/1e86dcff4d/packages/openal-soft/cherry-pick-b96a19c.patch",
-      "https://github.com/termux/termux-packages/blob/1e86dcff4d/packages/openal-soft/core-helpers.cpp.patch",
-      "https://github.com/termux/termux-packages/blob/1e86dcff4d/packages/openal-soft/utils-alsoft-config-mainwindow.cpp.patch"
+      "https://github.com/termux/termux-packages/blob/60d66fa123/packages/openal-soft/alc-alconfig.cpp.patch",
+      "https://github.com/termux/termux-packages/blob/60d66fa123/packages/openal-soft/cherry-pick-681d049.patch",
+      "https://github.com/termux/termux-packages/blob/60d66fa123/packages/openal-soft/cherry-pick-b96a19c.patch",
+      "https://github.com/termux/termux-packages/blob/60d66fa123/packages/openal-soft/core-helpers.cpp.patch",
+      "https://github.com/termux/termux-packages/blob/60d66fa123/packages/openal-soft/utils-alsoft-config-mainwindow.cpp.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux/termux-packages/1e86dcff4d/packages/openal-soft/alc-alconfig.cpp.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/1e86dcff4d/packages/openal-soft/cherry-pick-681d049.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/1e86dcff4d/packages/openal-soft/cherry-pick-b96a19c.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/1e86dcff4d/packages/openal-soft/core-helpers.cpp.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/1e86dcff4d/packages/openal-soft/utils-alsoft-config-mainwindow.cpp.patch"
+      "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/packages/openal-soft/alc-alconfig.cpp.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/packages/openal-soft/cherry-pick-681d049.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/packages/openal-soft/cherry-pick-b96a19c.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/packages/openal-soft/core-helpers.cpp.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/packages/openal-soft/utils-alsoft-config-mainwindow.cpp.patch"
     ],
     "auto_updated": true
   },
@@ -50393,7 +50448,7 @@
   },
   {
     "name": "wpa-supplicant",
-    "version": "2.12.1",
+    "version": "2.12.2",
     "description": "Utility providing key negotiation for WPA wireless networks",
     "homepage": "https://w1.fi/wpa_supplicant/",
     "depends": [
@@ -50401,28 +50456,28 @@
       "readline",
       "libnl"
     ],
-    "srcurl": "https://w1.fi/releases/wpa_supplicant-2.12.1.tar.gz",
+    "srcurl": "https://w1.fi/releases/wpa_supplicant-2.12.2.tar.gz",
     "maintainer": "@termux",
-    "package_sources_url": "https://github.com/termux/termux-packages/tree/b1d26fefa6/root-packages/wpa-supplicant",
-    "package_recipe_url": "https://github.com/termux/termux-packages/blob/b1d26fefa6/root-packages/wpa-supplicant/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/b1d26fefa6/root-packages/wpa-supplicant/build.sh",
+    "package_sources_url": "https://github.com/termux/termux-packages/tree/be02eadd63/root-packages/wpa-supplicant",
+    "package_recipe_url": "https://github.com/termux/termux-packages/blob/be02eadd63/root-packages/wpa-supplicant/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/be02eadd63/root-packages/wpa-supplicant/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux/termux-packages/blob/b1d26fefa6/root-packages/wpa-supplicant/Makefile.patch",
-      "https://github.com/termux/termux-packages/blob/b1d26fefa6/root-packages/wpa-supplicant/browser.c.patch",
-      "https://github.com/termux/termux-packages/blob/b1d26fefa6/root-packages/wpa-supplicant/defconfig.patch",
-      "https://github.com/termux/termux-packages/blob/b1d26fefa6/root-packages/wpa-supplicant/doc-paths.patch",
-      "https://github.com/termux/termux-packages/blob/b1d26fefa6/root-packages/wpa-supplicant/main.c.patch",
-      "https://github.com/termux/termux-packages/blob/b1d26fefa6/root-packages/wpa-supplicant/tncs.c.patch",
-      "https://github.com/termux/termux-packages/blob/b1d26fefa6/root-packages/wpa-supplicant/wpa_ctrl.c.patch"
+      "https://github.com/termux/termux-packages/blob/be02eadd63/root-packages/wpa-supplicant/Makefile.patch",
+      "https://github.com/termux/termux-packages/blob/be02eadd63/root-packages/wpa-supplicant/browser.c.patch",
+      "https://github.com/termux/termux-packages/blob/be02eadd63/root-packages/wpa-supplicant/defconfig.patch",
+      "https://github.com/termux/termux-packages/blob/be02eadd63/root-packages/wpa-supplicant/doc-paths.patch",
+      "https://github.com/termux/termux-packages/blob/be02eadd63/root-packages/wpa-supplicant/main.c.patch",
+      "https://github.com/termux/termux-packages/blob/be02eadd63/root-packages/wpa-supplicant/tncs.c.patch",
+      "https://github.com/termux/termux-packages/blob/be02eadd63/root-packages/wpa-supplicant/wpa_ctrl.c.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux/termux-packages/b1d26fefa6/root-packages/wpa-supplicant/Makefile.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/b1d26fefa6/root-packages/wpa-supplicant/browser.c.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/b1d26fefa6/root-packages/wpa-supplicant/defconfig.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/b1d26fefa6/root-packages/wpa-supplicant/doc-paths.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/b1d26fefa6/root-packages/wpa-supplicant/main.c.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/b1d26fefa6/root-packages/wpa-supplicant/tncs.c.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/b1d26fefa6/root-packages/wpa-supplicant/wpa_ctrl.c.patch"
+      "https://raw.githubusercontent.com/termux/termux-packages/be02eadd63/root-packages/wpa-supplicant/Makefile.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/be02eadd63/root-packages/wpa-supplicant/browser.c.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/be02eadd63/root-packages/wpa-supplicant/defconfig.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/be02eadd63/root-packages/wpa-supplicant/doc-paths.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/be02eadd63/root-packages/wpa-supplicant/main.c.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/be02eadd63/root-packages/wpa-supplicant/tncs.c.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/be02eadd63/root-packages/wpa-supplicant/wpa_ctrl.c.patch"
     ],
     "auto_updated": true
   },
@@ -56057,20 +56112,20 @@
     ],
     "srcurl": "https://github.com/glfw/glfw/archive/refs/tags/3.5.1.tar.gz",
     "maintainer": "@termux",
-    "package_sources_url": "https://github.com/termux/termux-packages/tree/e882f49c5b/x11-packages/glfw",
-    "package_recipe_url": "https://github.com/termux/termux-packages/blob/e882f49c5b/x11-packages/glfw/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/e882f49c5b/x11-packages/glfw/build.sh",
+    "package_sources_url": "https://github.com/termux/termux-packages/tree/60d66fa123/x11-packages/glfw",
+    "package_recipe_url": "https://github.com/termux/termux-packages/blob/60d66fa123/x11-packages/glfw/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/x11-packages/glfw/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux/termux-packages/blob/e882f49c5b/x11-packages/glfw/ime-support.patch",
-      "https://github.com/termux/termux-packages/blob/e882f49c5b/x11-packages/glfw/src-CMakeLists.txt.patch",
-      "https://github.com/termux/termux-packages/blob/e882f49c5b/x11-packages/glfw/src-wl_init.c.patch",
-      "https://github.com/termux/termux-packages/blob/e882f49c5b/x11-packages/glfw/src-x11_init.c.patch"
+      "https://github.com/termux/termux-packages/blob/60d66fa123/x11-packages/glfw/ime-support.patch",
+      "https://github.com/termux/termux-packages/blob/60d66fa123/x11-packages/glfw/src-CMakeLists.txt.patch",
+      "https://github.com/termux/termux-packages/blob/60d66fa123/x11-packages/glfw/src-wl_init.c.patch",
+      "https://github.com/termux/termux-packages/blob/60d66fa123/x11-packages/glfw/src-x11_init.c.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux/termux-packages/e882f49c5b/x11-packages/glfw/ime-support.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/e882f49c5b/x11-packages/glfw/src-CMakeLists.txt.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/e882f49c5b/x11-packages/glfw/src-wl_init.c.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/e882f49c5b/x11-packages/glfw/src-x11_init.c.patch"
+      "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/x11-packages/glfw/ime-support.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/x11-packages/glfw/src-CMakeLists.txt.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/x11-packages/glfw/src-wl_init.c.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/x11-packages/glfw/src-x11_init.c.patch"
     ],
     "auto_updated": true
   },
@@ -68086,7 +68141,7 @@
   },
   {
     "name": "mogan",
-    "version": "2026.3.11",
+    "version": "2026.3.12",
     "description": "A structure editor forked from GNU TeXmacs",
     "homepage": "https://github.com/XmacsLabs/mogan",
     "depends": [
@@ -68113,32 +68168,32 @@
       "qt6-qtsvg",
       "zlib"
     ],
-    "srcurl": "https://github.com/XmacsLabs/mogan/archive/refs/tags/v2026.3.11.tar.gz",
+    "srcurl": "https://github.com/XmacsLabs/mogan/archive/refs/tags/v2026.3.12.tar.gz",
     "maintainer": "@termux",
-    "package_sources_url": "https://github.com/termux/termux-packages/tree/92882f301a/x11-packages/mogan",
-    "package_recipe_url": "https://github.com/termux/termux-packages/blob/92882f301a/x11-packages/mogan/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/92882f301a/x11-packages/mogan/build.sh",
+    "package_sources_url": "https://github.com/termux/termux-packages/tree/2e2769bf38/x11-packages/mogan",
+    "package_recipe_url": "https://github.com/termux/termux-packages/blob/2e2769bf38/x11-packages/mogan/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/2e2769bf38/x11-packages/mogan/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux/termux-packages/blob/92882f301a/x11-packages/mogan/TeXmacs-progs-kernel-gui-kbd-define.scm.patch",
-      "https://github.com/termux/termux-packages/blob/92882f301a/x11-packages/mogan/lolly-System-Files-file.cpp.patch",
-      "https://github.com/termux/termux-packages/blob/92882f301a/x11-packages/mogan/src-Plugins-MuPDF-mupdf_renderer.cpp.patch",
-      "https://github.com/termux/termux-packages/blob/92882f301a/x11-packages/mogan/src-Plugins-Qt-QTMStartupTabWidget.cpp.patch",
-      "https://github.com/termux/termux-packages/blob/92882f301a/x11-packages/mogan/xmake-goldfish.lua.patch",
-      "https://github.com/termux/termux-packages/blob/92882f301a/x11-packages/mogan/xmake-packages-q-qtbase.patch",
-      "https://github.com/termux/termux-packages/blob/92882f301a/x11-packages/mogan/xmake-requires.lua.patch",
-      "https://github.com/termux/termux-packages/blob/92882f301a/x11-packages/mogan/xmake-targets-libmogan.lua.patch",
-      "https://github.com/termux/termux-packages/blob/92882f301a/x11-packages/mogan/xmake-targets-stem.lua.patch"
+      "https://github.com/termux/termux-packages/blob/2e2769bf38/x11-packages/mogan/TeXmacs-progs-kernel-gui-kbd-define.scm.patch",
+      "https://github.com/termux/termux-packages/blob/2e2769bf38/x11-packages/mogan/lolly-System-Files-file.cpp.patch",
+      "https://github.com/termux/termux-packages/blob/2e2769bf38/x11-packages/mogan/src-Plugins-MuPDF-mupdf_renderer.cpp.patch",
+      "https://github.com/termux/termux-packages/blob/2e2769bf38/x11-packages/mogan/src-Plugins-Qt-QTMStartupTabWidget.cpp.patch",
+      "https://github.com/termux/termux-packages/blob/2e2769bf38/x11-packages/mogan/xmake-goldfish.lua.patch",
+      "https://github.com/termux/termux-packages/blob/2e2769bf38/x11-packages/mogan/xmake-packages-q-qtbase.patch",
+      "https://github.com/termux/termux-packages/blob/2e2769bf38/x11-packages/mogan/xmake-requires.lua.patch",
+      "https://github.com/termux/termux-packages/blob/2e2769bf38/x11-packages/mogan/xmake-targets-libmogan.lua.patch",
+      "https://github.com/termux/termux-packages/blob/2e2769bf38/x11-packages/mogan/xmake-targets-stem.lua.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux/termux-packages/92882f301a/x11-packages/mogan/TeXmacs-progs-kernel-gui-kbd-define.scm.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/92882f301a/x11-packages/mogan/lolly-System-Files-file.cpp.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/92882f301a/x11-packages/mogan/src-Plugins-MuPDF-mupdf_renderer.cpp.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/92882f301a/x11-packages/mogan/src-Plugins-Qt-QTMStartupTabWidget.cpp.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/92882f301a/x11-packages/mogan/xmake-goldfish.lua.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/92882f301a/x11-packages/mogan/xmake-packages-q-qtbase.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/92882f301a/x11-packages/mogan/xmake-requires.lua.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/92882f301a/x11-packages/mogan/xmake-targets-libmogan.lua.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/92882f301a/x11-packages/mogan/xmake-targets-stem.lua.patch"
+      "https://raw.githubusercontent.com/termux/termux-packages/2e2769bf38/x11-packages/mogan/TeXmacs-progs-kernel-gui-kbd-define.scm.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/2e2769bf38/x11-packages/mogan/lolly-System-Files-file.cpp.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/2e2769bf38/x11-packages/mogan/src-Plugins-MuPDF-mupdf_renderer.cpp.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/2e2769bf38/x11-packages/mogan/src-Plugins-Qt-QTMStartupTabWidget.cpp.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/2e2769bf38/x11-packages/mogan/xmake-goldfish.lua.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/2e2769bf38/x11-packages/mogan/xmake-packages-q-qtbase.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/2e2769bf38/x11-packages/mogan/xmake-requires.lua.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/2e2769bf38/x11-packages/mogan/xmake-targets-libmogan.lua.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/2e2769bf38/x11-packages/mogan/xmake-targets-stem.lua.patch"
     ],
     "auto_updated": true
   },
@@ -71098,8 +71153,6 @@
       "libarchive",
       "libqrencode",
       "openal-soft",
-      "openjdk-21",
-      "openjdk-21-x",
       "qt6-qtbase-gtk-platformtheme",
       "qt6-qtimageformats",
       "qt6-qtnetworkauth",
@@ -71108,16 +71161,16 @@
     ],
     "srcurl": "git+https://github.com/PrismLauncher/PrismLauncher",
     "maintainer": "@CosmyBeyondStars",
-    "package_sources_url": "https://github.com/termux/termux-packages/tree/f9338cad13/x11-packages/prismlauncher",
-    "package_recipe_url": "https://github.com/termux/termux-packages/blob/f9338cad13/x11-packages/prismlauncher/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/f9338cad13/x11-packages/prismlauncher/build.sh",
+    "package_sources_url": "https://github.com/termux/termux-packages/tree/60d66fa123/x11-packages/prismlauncher",
+    "package_recipe_url": "https://github.com/termux/termux-packages/blob/60d66fa123/x11-packages/prismlauncher/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/x11-packages/prismlauncher/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux/termux-packages/blob/f9338cad13/x11-packages/prismlauncher/bump-java.patch",
-      "https://github.com/termux/termux-packages/blob/f9338cad13/x11-packages/prismlauncher/force-android.patch"
+      "https://github.com/termux/termux-packages/blob/60d66fa123/x11-packages/prismlauncher/bump-java.patch",
+      "https://github.com/termux/termux-packages/blob/60d66fa123/x11-packages/prismlauncher/force-android.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux/termux-packages/f9338cad13/x11-packages/prismlauncher/bump-java.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/f9338cad13/x11-packages/prismlauncher/force-android.patch"
+      "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/x11-packages/prismlauncher/bump-java.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/60d66fa123/x11-packages/prismlauncher/force-android.patch"
     ],
     "auto_updated": true
   },
