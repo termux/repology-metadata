@@ -3100,6 +3100,25 @@
     "auto_updated": false
   },
   {
+    "name": "box2d",
+    "version": "3.2.0",
+    "description": "2D rigid body simulation library for games",
+    "homepage": "http://www.box2d.org/",
+    "depends": [],
+    "srcurl": "https://github.com/erincatto/Box2D/archive/v3.2.0.tar.gz",
+    "maintainer": "@termux",
+    "package_sources_url": "https://github.com/termux/termux-packages/tree/d12c119212/packages/box2d",
+    "package_recipe_url": "https://github.com/termux/termux-packages/blob/d12c119212/packages/box2d/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/d12c119212/packages/box2d/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux/termux-packages/blob/d12c119212/packages/box2d/0001-aligned_alloc.patch"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux/termux-packages/d12c119212/packages/box2d/0001-aligned_alloc.patch"
+    ],
+    "auto_updated": true
+  },
+  {
     "name": "boxes",
     "version": "2.3.2",
     "description": "A command line filter program which draws ASCII art boxes around your input text",
@@ -5033,7 +5052,7 @@
   },
   {
     "name": "codex",
-    "version": "0.174.0",
+    "version": "0.175.0",
     "description": "Lightweight coding agent that runs in your terminal",
     "homepage": "https://github.com/openai/codex",
     "depends": [
@@ -5041,36 +5060,36 @@
       "libc++",
       "openssl"
     ],
-    "srcurl": "https://github.com/openai/codex/archive/refs/tags/rust-v0.174.0.tar.gz",
+    "srcurl": "https://github.com/openai/codex/archive/refs/tags/rust-v0.175.0.tar.gz",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux/termux-packages/tree/6e5523f48c/packages/codex",
-    "package_recipe_url": "https://github.com/termux/termux-packages/blob/6e5523f48c/packages/codex/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/6e5523f48c/packages/codex/build.sh",
+    "package_sources_url": "https://github.com/termux/termux-packages/tree/6c92860147/packages/codex",
+    "package_recipe_url": "https://github.com/termux/termux-packages/blob/6c92860147/packages/codex/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/6c92860147/packages/codex/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux/termux-packages/blob/6e5523f48c/packages/codex/android-daemon-auto-start.patch",
-      "https://github.com/termux/termux-packages/blob/6e5523f48c/packages/codex/android-mxc-sdk-unsupported.patch",
-      "https://github.com/termux/termux-packages/blob/6e5523f48c/packages/codex/rust-cc-allow-warnings.diff",
-      "https://github.com/termux/termux-packages/blob/6e5523f48c/packages/codex/rust-cc-do-not-concatenate-all-the-CFLAGS.diff",
-      "https://github.com/termux/termux-packages/blob/6e5523f48c/packages/codex/rusty-v8-search-files-with-target-suffix.diff",
-      "https://github.com/termux/termux-packages/blob/6e5523f48c/packages/codex/v8-patches/0001-unset-BINDGEN_EXTRA_CLANG_ARGS-in-v8_s-bindgen.patch",
-      "https://github.com/termux/termux-packages/blob/6e5523f48c/packages/codex/v8-patches/0002-install-sysroot.patch",
-      "https://github.com/termux/termux-packages/blob/6e5523f48c/packages/codex/v8-patches/0003-allow-custom-ndk.patch",
-      "https://github.com/termux/termux-packages/blob/6e5523f48c/packages/codex/v8-patches/0101-reland-jumbo-scripts.patch",
-      "https://github.com/termux/termux-packages/blob/6e5523f48c/packages/codex/v8-patches/0102-reland-jumbo-cflags.patch",
-      "https://github.com/termux/termux-packages/blob/6e5523f48c/packages/codex/v8-patches/0103-reland-jumbo-for-v8.patch"
+      "https://github.com/termux/termux-packages/blob/6c92860147/packages/codex/android-daemon-auto-start.patch",
+      "https://github.com/termux/termux-packages/blob/6c92860147/packages/codex/android-mxc-sdk-unsupported.patch",
+      "https://github.com/termux/termux-packages/blob/6c92860147/packages/codex/rust-cc-allow-warnings.diff",
+      "https://github.com/termux/termux-packages/blob/6c92860147/packages/codex/rust-cc-do-not-concatenate-all-the-CFLAGS.diff",
+      "https://github.com/termux/termux-packages/blob/6c92860147/packages/codex/rusty-v8-search-files-with-target-suffix.diff",
+      "https://github.com/termux/termux-packages/blob/6c92860147/packages/codex/v8-patches/0001-unset-BINDGEN_EXTRA_CLANG_ARGS-in-v8_s-bindgen.patch",
+      "https://github.com/termux/termux-packages/blob/6c92860147/packages/codex/v8-patches/0002-install-sysroot.patch",
+      "https://github.com/termux/termux-packages/blob/6c92860147/packages/codex/v8-patches/0003-allow-custom-ndk.patch",
+      "https://github.com/termux/termux-packages/blob/6c92860147/packages/codex/v8-patches/0101-reland-jumbo-scripts.patch",
+      "https://github.com/termux/termux-packages/blob/6c92860147/packages/codex/v8-patches/0102-reland-jumbo-cflags.patch",
+      "https://github.com/termux/termux-packages/blob/6c92860147/packages/codex/v8-patches/0103-reland-jumbo-for-v8.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux/termux-packages/6e5523f48c/packages/codex/android-daemon-auto-start.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/6e5523f48c/packages/codex/android-mxc-sdk-unsupported.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/6e5523f48c/packages/codex/rust-cc-allow-warnings.diff",
-      "https://raw.githubusercontent.com/termux/termux-packages/6e5523f48c/packages/codex/rust-cc-do-not-concatenate-all-the-CFLAGS.diff",
-      "https://raw.githubusercontent.com/termux/termux-packages/6e5523f48c/packages/codex/rusty-v8-search-files-with-target-suffix.diff",
-      "https://raw.githubusercontent.com/termux/termux-packages/6e5523f48c/packages/codex/v8-patches/0001-unset-BINDGEN_EXTRA_CLANG_ARGS-in-v8_s-bindgen.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/6e5523f48c/packages/codex/v8-patches/0002-install-sysroot.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/6e5523f48c/packages/codex/v8-patches/0003-allow-custom-ndk.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/6e5523f48c/packages/codex/v8-patches/0101-reland-jumbo-scripts.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/6e5523f48c/packages/codex/v8-patches/0102-reland-jumbo-cflags.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/6e5523f48c/packages/codex/v8-patches/0103-reland-jumbo-for-v8.patch"
+      "https://raw.githubusercontent.com/termux/termux-packages/6c92860147/packages/codex/android-daemon-auto-start.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/6c92860147/packages/codex/android-mxc-sdk-unsupported.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/6c92860147/packages/codex/rust-cc-allow-warnings.diff",
+      "https://raw.githubusercontent.com/termux/termux-packages/6c92860147/packages/codex/rust-cc-do-not-concatenate-all-the-CFLAGS.diff",
+      "https://raw.githubusercontent.com/termux/termux-packages/6c92860147/packages/codex/rusty-v8-search-files-with-target-suffix.diff",
+      "https://raw.githubusercontent.com/termux/termux-packages/6c92860147/packages/codex/v8-patches/0001-unset-BINDGEN_EXTRA_CLANG_ARGS-in-v8_s-bindgen.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/6c92860147/packages/codex/v8-patches/0002-install-sysroot.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/6c92860147/packages/codex/v8-patches/0003-allow-custom-ndk.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/6c92860147/packages/codex/v8-patches/0101-reland-jumbo-scripts.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/6c92860147/packages/codex/v8-patches/0102-reland-jumbo-cflags.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/6c92860147/packages/codex/v8-patches/0103-reland-jumbo-for-v8.patch"
     ],
     "auto_updated": true
   },
@@ -9422,24 +9441,24 @@
   },
   {
     "name": "flex",
-    "version": "2.7.17",
+    "version": "2.7.18",
     "description": "Fast lexical analyser generator",
     "homepage": "https://github.com/westes/flex",
     "depends": [
       "m4"
     ],
-    "srcurl": "https://github.com/westes/flex/releases/download/v2.7.17/flex-2.7.17.tar.gz",
+    "srcurl": "https://github.com/westes/flex/releases/download/v2.7.18/flex-2.7.18.tar.gz",
     "maintainer": "@termux",
-    "package_sources_url": "https://github.com/termux/termux-packages/tree/1a03edc8b7/packages/flex",
-    "package_recipe_url": "https://github.com/termux/termux-packages/blob/1a03edc8b7/packages/flex/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/1a03edc8b7/packages/flex/build.sh",
+    "package_sources_url": "https://github.com/termux/termux-packages/tree/9713ae5f34/packages/flex",
+    "package_recipe_url": "https://github.com/termux/termux-packages/blob/9713ae5f34/packages/flex/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/9713ae5f34/packages/flex/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux/termux-packages/blob/1a03edc8b7/packages/flex/Makefile.in.patch",
-      "https://github.com/termux/termux-packages/blob/1a03edc8b7/packages/flex/src-flexdef.h.patch"
+      "https://github.com/termux/termux-packages/blob/9713ae5f34/packages/flex/Makefile.in.patch",
+      "https://github.com/termux/termux-packages/blob/9713ae5f34/packages/flex/src-flexdef.h.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux/termux-packages/1a03edc8b7/packages/flex/Makefile.in.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/1a03edc8b7/packages/flex/src-flexdef.h.patch"
+      "https://raw.githubusercontent.com/termux/termux-packages/9713ae5f34/packages/flex/Makefile.in.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/9713ae5f34/packages/flex/src-flexdef.h.patch"
     ],
     "auto_updated": true
   },
@@ -14979,6 +14998,21 @@
     "auto_updated": true
   },
   {
+    "name": "iso-codes",
+    "version": "4.20.1",
+    "description": "Lists of the country, language, and currency names",
+    "homepage": "https://salsa.debian.org/iso-codes-team/iso-codes",
+    "depends": [],
+    "srcurl": "https://salsa.debian.org/iso-codes-team/iso-codes/-/archive/v4.20.1/iso-codes-v4.20.1.tar.gz",
+    "maintainer": "@termux",
+    "package_sources_url": "https://github.com/termux/termux-packages/tree/d12c119212/packages/iso-codes",
+    "package_recipe_url": "https://github.com/termux/termux-packages/blob/d12c119212/packages/iso-codes/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/d12c119212/packages/iso-codes/build.sh",
+    "package_patch_urls": [],
+    "package_patch_raw_urls": [],
+    "auto_updated": true
+  },
+  {
     "name": "isync",
     "version": "1.5.1",
     "description": "IMAP and MailDir mailbox synchronizer",
@@ -17832,6 +17866,23 @@
       "https://raw.githubusercontent.com/termux/termux-packages/e348dbb8e3/packages/libdart/cmake-dart.pc.in.patch"
     ],
     "auto_updated": true
+  },
+  {
+    "name": "libdatachannel",
+    "version": "0.24.6",
+    "description": "C/C++ WebRTC network library featuring Data Channels, Media Transport, and WebSockets",
+    "homepage": "https://libdatachannel.org/",
+    "depends": [
+      "openssl"
+    ],
+    "srcurl": "https://github.com/paullouisageneau/libdatachannel/archive/refs/tags/v0.24.6.tar.gz",
+    "maintainer": "@termux",
+    "package_sources_url": "https://github.com/termux/termux-packages/tree/d12c119212/packages/libdatachannel",
+    "package_recipe_url": "https://github.com/termux/termux-packages/blob/d12c119212/packages/libdatachannel/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/d12c119212/packages/libdatachannel/build.sh",
+    "package_patch_urls": [],
+    "package_patch_raw_urls": [],
+    "auto_updated": false
   },
   {
     "name": "libdav1d",
@@ -25055,7 +25106,7 @@
   },
   {
     "name": "libxapian",
-    "version": "2.2.0",
+    "version": "2.2.1",
     "description": "Xapian search engine library",
     "homepage": "https://xapian.org",
     "depends": [
@@ -25063,11 +25114,11 @@
       "libuuid",
       "zlib"
     ],
-    "srcurl": "https://oligarchy.co.uk/xapian/2.2.0/xapian-core-2.2.0.tar.xz",
+    "srcurl": "https://oligarchy.co.uk/xapian/2.2.1/xapian-core-2.2.1.tar.xz",
     "maintainer": "@termux",
-    "package_sources_url": "https://github.com/termux/termux-packages/tree/44ec20b8e1/packages/libxapian",
-    "package_recipe_url": "https://github.com/termux/termux-packages/blob/44ec20b8e1/packages/libxapian/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/44ec20b8e1/packages/libxapian/build.sh",
+    "package_sources_url": "https://github.com/termux/termux-packages/tree/8a7997c494/packages/libxapian",
+    "package_recipe_url": "https://github.com/termux/termux-packages/blob/8a7997c494/packages/libxapian/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/8a7997c494/packages/libxapian/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": true
@@ -25319,6 +25370,24 @@
     "package_sources_url": "https://github.com/termux/termux-packages/tree/f4a4011cd7/packages/libxlsxwriter",
     "package_recipe_url": "https://github.com/termux/termux-packages/blob/f4a4011cd7/packages/libxlsxwriter/build.sh",
     "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/f4a4011cd7/packages/libxlsxwriter/build.sh",
+    "package_patch_urls": [],
+    "package_patch_raw_urls": [],
+    "auto_updated": true
+  },
+  {
+    "name": "libxml++-5.0",
+    "version": "5.6.1",
+    "description": "A C++ wrapper for the libxml2 XML parser library (version 5.0)",
+    "homepage": "https://libxmlplusplus.github.io/libxmlplusplus/",
+    "depends": [
+      "libxml2",
+      "libiconv"
+    ],
+    "srcurl": "https://github.com/libxmlplusplus/libxmlplusplus/releases/download/5.6.1/libxml++-5.6.1.tar.xz",
+    "maintainer": "@IntinteDAO",
+    "package_sources_url": "https://github.com/termux/termux-packages/tree/d12c119212/packages/libxml++-5.0",
+    "package_recipe_url": "https://github.com/termux/termux-packages/blob/d12c119212/packages/libxml++-5.0/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/d12c119212/packages/libxml++-5.0/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": true
@@ -30666,18 +30735,18 @@
       "tree-sitter-parsers",
       "utf8proc"
     ],
-    "srcurl": "https://github.com/neovim/neovim/archive/ae59d97d62.tar.gz",
+    "srcurl": "https://github.com/neovim/neovim/archive/4003f6c8d3.tar.gz",
     "maintainer": "Joshua Kahn <tom@termux.dev>",
-    "package_sources_url": "https://github.com/termux/termux-packages/tree/397e037ed3/packages/neovim-nightly",
-    "package_recipe_url": "https://github.com/termux/termux-packages/blob/397e037ed3/packages/neovim-nightly/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/397e037ed3/packages/neovim-nightly/build.sh",
+    "package_sources_url": "https://github.com/termux/termux-packages/tree/33d904a204/packages/neovim-nightly",
+    "package_recipe_url": "https://github.com/termux/termux-packages/blob/33d904a204/packages/neovim-nightly/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/33d904a204/packages/neovim-nightly/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux/termux-packages/blob/397e037ed3/packages/neovim-nightly/disable-checkhealth-locale-warning.patch",
-      "https://github.com/termux/termux-packages/blob/397e037ed3/packages/neovim-nightly/src-nvim-os-stdpaths.c.patch"
+      "https://github.com/termux/termux-packages/blob/33d904a204/packages/neovim-nightly/disable-checkhealth-locale-warning.patch",
+      "https://github.com/termux/termux-packages/blob/33d904a204/packages/neovim-nightly/src-nvim-os-stdpaths.c.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux/termux-packages/397e037ed3/packages/neovim-nightly/disable-checkhealth-locale-warning.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/397e037ed3/packages/neovim-nightly/src-nvim-os-stdpaths.c.patch"
+      "https://raw.githubusercontent.com/termux/termux-packages/33d904a204/packages/neovim-nightly/disable-checkhealth-locale-warning.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/33d904a204/packages/neovim-nightly/src-nvim-os-stdpaths.c.patch"
     ],
     "auto_updated": true
   },
@@ -37597,6 +37666,21 @@
     "auto_updated": true
   },
   {
+    "name": "qrcodegen",
+    "version": "1.8.0",
+    "description": "High-quality C and C++ QR Code generator library",
+    "homepage": "https://github.com/nayuki/QR-Code-generator",
+    "depends": [],
+    "srcurl": "https://github.com/EasyCoding/qrcodegen-cmake/archive/refs/tags/v1.8.0-cmake5.tar.gz",
+    "maintainer": "@termux",
+    "package_sources_url": "https://github.com/termux/termux-packages/tree/d12c119212/packages/qrcodegen",
+    "package_recipe_url": "https://github.com/termux/termux-packages/blob/d12c119212/packages/qrcodegen/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/d12c119212/packages/qrcodegen/build.sh",
+    "package_patch_urls": [],
+    "package_patch_raw_urls": [],
+    "auto_updated": true
+  },
+  {
     "name": "qrsspig",
     "version": "0.8.1",
     "description": "Headless QRSS grabber for Raspberry Pi's",
@@ -42480,6 +42564,25 @@
     "auto_updated": true
   },
   {
+    "name": "tagparser",
+    "version": "12.5.4",
+    "description": "C++ library for reading and writing MP4 (iTunes), ID3, Vorbis, Opus, FLAC and Matroska tags",
+    "homepage": "https://github.com/Martchus/tagparser",
+    "depends": [
+      "libc++",
+      "libc++utilities",
+      "zlib"
+    ],
+    "srcurl": "https://github.com/Martchus/tagparser/archive/refs/tags/v12.5.4.tar.gz",
+    "maintainer": "@termux",
+    "package_sources_url": "https://github.com/termux/termux-packages/tree/d12c119212/packages/tagparser",
+    "package_recipe_url": "https://github.com/termux/termux-packages/blob/d12c119212/packages/tagparser/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/d12c119212/packages/tagparser/build.sh",
+    "package_patch_urls": [],
+    "package_patch_raw_urls": [],
+    "auto_updated": true
+  },
+  {
     "name": "taplo",
     "version": "0.10.0",
     "description": "A TOML LSP and toolkit",
@@ -44641,17 +44744,17 @@
   },
   {
     "name": "ttyplot",
-    "version": "1.7.6",
+    "version": "1.9.1",
     "description": "A realtime plotting utility for terminal with data input from stdin",
     "homepage": "https://github.com/tenox7/ttyplot",
     "depends": [
       "ncurses"
     ],
-    "srcurl": "https://github.com/tenox7/ttyplot/archive/refs/tags/1.7.6.tar.gz",
+    "srcurl": "https://github.com/tenox7/ttyplot/archive/refs/tags/1.9.1.tar.gz",
     "maintainer": "@termux",
-    "package_sources_url": "https://github.com/termux/termux-packages/tree/eacc2d642d/packages/ttyplot",
-    "package_recipe_url": "https://github.com/termux/termux-packages/blob/eacc2d642d/packages/ttyplot/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/eacc2d642d/packages/ttyplot/build.sh",
+    "package_sources_url": "https://github.com/termux/termux-packages/tree/86c1a248e7/packages/ttyplot",
+    "package_recipe_url": "https://github.com/termux/termux-packages/blob/86c1a248e7/packages/ttyplot/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/86c1a248e7/packages/ttyplot/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": true
@@ -45826,34 +45929,34 @@
   },
   {
     "name": "valkey",
-    "version": "9.2.1",
+    "version": "9.2.2",
     "description": "In-memory data structure store used as a database, cache and message broker",
     "homepage": "https://valkey.io/",
     "depends": [],
-    "srcurl": "https://github.com/valkey-io/valkey/archive/refs/tags/9.2.1.tar.gz",
+    "srcurl": "https://github.com/valkey-io/valkey/archive/refs/tags/9.2.2.tar.gz",
     "maintainer": "@termux",
-    "package_sources_url": "https://github.com/termux/termux-packages/tree/cf25013e77/packages/valkey",
-    "package_recipe_url": "https://github.com/termux/termux-packages/blob/cf25013e77/packages/valkey/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/cf25013e77/packages/valkey/build.sh",
+    "package_sources_url": "https://github.com/termux/termux-packages/tree/9362aa5cd1/packages/valkey",
+    "package_recipe_url": "https://github.com/termux/termux-packages/blob/9362aa5cd1/packages/valkey/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/9362aa5cd1/packages/valkey/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux/termux-packages/blob/cf25013e77/packages/valkey/fix-cflags.patch",
-      "https://github.com/termux/termux-packages/blob/cf25013e77/packages/valkey/fix-deps-lua.patch",
-      "https://github.com/termux/termux-packages/blob/cf25013e77/packages/valkey/fix-unused-variable-static-assert-i686.patch",
-      "https://github.com/termux/termux-packages/blob/cf25013e77/packages/valkey/pthread_cancel.patch",
-      "https://github.com/termux/termux-packages/blob/cf25013e77/packages/valkey/rename-struct-user.patch",
-      "https://github.com/termux/termux-packages/blob/cf25013e77/packages/valkey/setproctitle.patch",
-      "https://github.com/termux/termux-packages/blob/cf25013e77/packages/valkey/valkey-android-strtok.patch",
-      "https://github.com/termux/termux-packages/blob/cf25013e77/packages/valkey/valkey.conf.patch"
+      "https://github.com/termux/termux-packages/blob/9362aa5cd1/packages/valkey/fix-cflags.patch",
+      "https://github.com/termux/termux-packages/blob/9362aa5cd1/packages/valkey/fix-deps-lua.patch",
+      "https://github.com/termux/termux-packages/blob/9362aa5cd1/packages/valkey/fix-unused-variable-static-assert-i686.patch",
+      "https://github.com/termux/termux-packages/blob/9362aa5cd1/packages/valkey/pthread_cancel.patch",
+      "https://github.com/termux/termux-packages/blob/9362aa5cd1/packages/valkey/rename-struct-user.patch",
+      "https://github.com/termux/termux-packages/blob/9362aa5cd1/packages/valkey/setproctitle.patch",
+      "https://github.com/termux/termux-packages/blob/9362aa5cd1/packages/valkey/valkey-android-strtok.patch",
+      "https://github.com/termux/termux-packages/blob/9362aa5cd1/packages/valkey/valkey.conf.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux/termux-packages/cf25013e77/packages/valkey/fix-cflags.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/cf25013e77/packages/valkey/fix-deps-lua.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/cf25013e77/packages/valkey/fix-unused-variable-static-assert-i686.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/cf25013e77/packages/valkey/pthread_cancel.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/cf25013e77/packages/valkey/rename-struct-user.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/cf25013e77/packages/valkey/setproctitle.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/cf25013e77/packages/valkey/valkey-android-strtok.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/cf25013e77/packages/valkey/valkey.conf.patch"
+      "https://raw.githubusercontent.com/termux/termux-packages/9362aa5cd1/packages/valkey/fix-cflags.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/9362aa5cd1/packages/valkey/fix-deps-lua.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/9362aa5cd1/packages/valkey/fix-unused-variable-static-assert-i686.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/9362aa5cd1/packages/valkey/pthread_cancel.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/9362aa5cd1/packages/valkey/rename-struct-user.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/9362aa5cd1/packages/valkey/setproctitle.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/9362aa5cd1/packages/valkey/valkey-android-strtok.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/9362aa5cd1/packages/valkey/valkey.conf.patch"
     ],
     "auto_updated": true
   },
@@ -46997,6 +47100,29 @@
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": true
+  },
+  {
+    "name": "websocketpp",
+    "version": "0.8.2",
+    "description": "C++/Boost Asio based websocket client/server library",
+    "homepage": "https://www.zaphoyd.com/websocketpp/",
+    "depends": [
+      "libasio",
+      "openssl",
+      "zlib"
+    ],
+    "srcurl": "https://github.com/zaphoyd/websocketpp/archive/0.8.2.tar.gz",
+    "maintainer": "@termux",
+    "package_sources_url": "https://github.com/termux/termux-packages/tree/d12c119212/packages/websocketpp",
+    "package_recipe_url": "https://github.com/termux/termux-packages/blob/d12c119212/packages/websocketpp/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/d12c119212/packages/websocketpp/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux/termux-packages/blob/d12c119212/packages/websocketpp/0001-boost-1_87-compat.patch"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux/termux-packages/d12c119212/packages/websocketpp/0001-boost-1_87-compat.patch"
+    ],
+    "auto_updated": false
   },
   {
     "name": "webtunnel",
@@ -52052,25 +52178,6 @@
       "https://raw.githubusercontent.com/termux/termux-packages/0b0ae7d1d5/x11-packages/bochs/bx_debug-Makefile.in.patch",
       "https://raw.githubusercontent.com/termux/termux-packages/0b0ae7d1d5/x11-packages/bochs/configure.patch",
       "https://raw.githubusercontent.com/termux/termux-packages/0b0ae7d1d5/x11-packages/bochs/gui-term.cc.patch"
-    ],
-    "auto_updated": true
-  },
-  {
-    "name": "box2d",
-    "version": "3.2.0",
-    "description": "2D rigid body simulation library for games",
-    "homepage": "http://www.box2d.org/",
-    "depends": [],
-    "srcurl": "https://github.com/erincatto/Box2D/archive/v3.2.0.tar.gz",
-    "maintainer": "@termux",
-    "package_sources_url": "https://github.com/termux/termux-packages/tree/ccb9f56eca/x11-packages/box2d",
-    "package_recipe_url": "https://github.com/termux/termux-packages/blob/ccb9f56eca/x11-packages/box2d/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/ccb9f56eca/x11-packages/box2d/build.sh",
-    "package_patch_urls": [
-      "https://github.com/termux/termux-packages/blob/ccb9f56eca/x11-packages/box2d/0001-aligned_alloc.patch"
-    ],
-    "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux/termux-packages/ccb9f56eca/x11-packages/box2d/0001-aligned_alloc.patch"
     ],
     "auto_updated": true
   },
@@ -57939,21 +58046,6 @@
     "auto_updated": true
   },
   {
-    "name": "iso-codes",
-    "version": "4.20.1",
-    "description": "Lists of the country, language, and currency names",
-    "homepage": "https://salsa.debian.org/iso-codes-team/iso-codes",
-    "depends": [],
-    "srcurl": "https://salsa.debian.org/iso-codes-team/iso-codes/-/archive/v4.20.1/iso-codes-v4.20.1.tar.gz",
-    "maintainer": "@termux",
-    "package_sources_url": "https://github.com/termux/termux-packages/tree/b09a8342e7/x11-packages/iso-codes",
-    "package_recipe_url": "https://github.com/termux/termux-packages/blob/b09a8342e7/x11-packages/iso-codes/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/b09a8342e7/x11-packages/iso-codes/build.sh",
-    "package_patch_urls": [],
-    "package_patch_raw_urls": [],
-    "auto_updated": true
-  },
-  {
     "name": "itinerary",
     "version": "26.08.3",
     "description": "Itinerary and boarding pass management application",
@@ -63734,23 +63826,6 @@
     "auto_updated": true
   },
   {
-    "name": "libdatachannel",
-    "version": "0.24.6",
-    "description": "C/C++ WebRTC network library featuring Data Channels, Media Transport, and WebSockets",
-    "homepage": "https://libdatachannel.org/",
-    "depends": [
-      "openssl"
-    ],
-    "srcurl": "https://github.com/paullouisageneau/libdatachannel/archive/refs/tags/v0.24.6.tar.gz",
-    "maintainer": "@termux",
-    "package_sources_url": "https://github.com/termux/termux-packages/tree/1b26f2d117/x11-packages/libdatachannel",
-    "package_recipe_url": "https://github.com/termux/termux-packages/blob/1b26f2d117/x11-packages/libdatachannel/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/1b26f2d117/x11-packages/libdatachannel/build.sh",
-    "package_patch_urls": [],
-    "package_patch_raw_urls": [],
-    "auto_updated": false
-  },
-  {
     "name": "libdbusmenu",
     "version": "16.04.0",
     "description": "A small library designed to make sharing and displaying of menu structures over DBus",
@@ -65656,24 +65731,6 @@
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": false
-  },
-  {
-    "name": "libxml++-5.0",
-    "version": "5.6.1",
-    "description": "A C++ wrapper for the libxml2 XML parser library (version 5.0)",
-    "homepage": "https://libxmlplusplus.github.io/libxmlplusplus/",
-    "depends": [
-      "libxml2",
-      "libiconv"
-    ],
-    "srcurl": "https://github.com/libxmlplusplus/libxmlplusplus/releases/download/5.6.1/libxml++-5.6.1.tar.xz",
-    "maintainer": "@IntinteDAO",
-    "package_sources_url": "https://github.com/termux/termux-packages/tree/99e520dfc3/x11-packages/libxml++-5.0",
-    "package_recipe_url": "https://github.com/termux/termux-packages/blob/99e520dfc3/x11-packages/libxml++-5.0/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/99e520dfc3/x11-packages/libxml++-5.0/build.sh",
-    "package_patch_urls": [],
-    "package_patch_raw_urls": [],
-    "auto_updated": true
   },
   {
     "name": "libxmu",
@@ -71793,21 +71850,6 @@
     "auto_updated": false
   },
   {
-    "name": "qrcodegen",
-    "version": "1.8.0",
-    "description": "High-quality C and C++ QR Code generator library",
-    "homepage": "https://github.com/nayuki/QR-Code-generator",
-    "depends": [],
-    "srcurl": "https://github.com/EasyCoding/qrcodegen-cmake/archive/refs/tags/v1.8.0-cmake5.tar.gz",
-    "maintainer": "@termux",
-    "package_sources_url": "https://github.com/termux/termux-packages/tree/fc9be39057/x11-packages/qrcodegen",
-    "package_recipe_url": "https://github.com/termux/termux-packages/blob/fc9be39057/x11-packages/qrcodegen/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/fc9be39057/x11-packages/qrcodegen/build.sh",
-    "package_patch_urls": [],
-    "package_patch_raw_urls": [],
-    "auto_updated": true
-  },
-  {
     "name": "qscintilla",
     "version": "2.14.1",
     "description": "QScintilla is a port to Qt of the Scintilla editing component",
@@ -74879,25 +74921,6 @@
     "auto_updated": true
   },
   {
-    "name": "tagparser",
-    "version": "12.5.4",
-    "description": "C++ library for reading and writing MP4 (iTunes), ID3, Vorbis, Opus, FLAC and Matroska tags",
-    "homepage": "https://github.com/Martchus/tagparser",
-    "depends": [
-      "libc++",
-      "libc++utilities",
-      "zlib"
-    ],
-    "srcurl": "https://github.com/Martchus/tagparser/archive/refs/tags/v12.5.4.tar.gz",
-    "maintainer": "@termux",
-    "package_sources_url": "https://github.com/termux/termux-packages/tree/941632f2c1/x11-packages/tagparser",
-    "package_recipe_url": "https://github.com/termux/termux-packages/blob/941632f2c1/x11-packages/tagparser/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/941632f2c1/x11-packages/tagparser/build.sh",
-    "package_patch_urls": [],
-    "package_patch_raw_urls": [],
-    "auto_updated": true
-  },
-  {
     "name": "telegram-desktop",
     "version": "7.5.1",
     "description": "Telegram Desktop Client",
@@ -76268,29 +76291,6 @@
     "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/b801d1e33f/x11-packages/webkitgtk-6.0/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
-    "auto_updated": false
-  },
-  {
-    "name": "websocketpp",
-    "version": "0.8.2",
-    "description": "C++/Boost Asio based websocket client/server library",
-    "homepage": "https://www.zaphoyd.com/websocketpp/",
-    "depends": [
-      "libasio",
-      "openssl",
-      "zlib"
-    ],
-    "srcurl": "https://github.com/zaphoyd/websocketpp/archive/0.8.2.tar.gz",
-    "maintainer": "@termux",
-    "package_sources_url": "https://github.com/termux/termux-packages/tree/7f4a0a95ab/x11-packages/websocketpp",
-    "package_recipe_url": "https://github.com/termux/termux-packages/blob/7f4a0a95ab/x11-packages/websocketpp/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/7f4a0a95ab/x11-packages/websocketpp/build.sh",
-    "package_patch_urls": [
-      "https://github.com/termux/termux-packages/blob/7f4a0a95ab/x11-packages/websocketpp/0001-boost-1_87-compat.patch"
-    ],
-    "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux/termux-packages/7f4a0a95ab/x11-packages/websocketpp/0001-boost-1_87-compat.patch"
-    ],
     "auto_updated": false
   },
   {
