@@ -127,6 +127,9 @@ check_package() {
 	print_json_element "version" "${version##*+really}"
 	print_json_element "description" "$TERMUX_PKG_DESCRIPTION"
 	print_json_element "homepage" "$TERMUX_PKG_HOMEPAGE"
+	if [ -n "$TERMUX_PKG_REPOLOGY_METADATA_CATEGORY" ]; then
+		print_json_element "category" "$TERMUX_PKG_REPOLOGY_METADATA_CATEGORY"
+	fi
 
 	# sed groups does (respectively):
         #   Remove (optional) versioning, as in TERMUX_PKG_DEPENDS="libfoo (>= 1.0)"
