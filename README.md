@@ -6,7 +6,8 @@ It is updated automatically once per 6 hours by Github Actions.
 
 ## Format
 
-`packages.json` is a JSON array with one object per package, consumed by the
+`packages.json` is a JSON array with one object per package and subpackage,
+consumed by the
 [`TermuxJsonParser`](https://github.com/repology/repology-updater/blob/master/repology/parsers/parsers/termux.py)
 of [repology-updater](https://github.com/repology/repology-updater). There is
 no separate schema document; that parser is the reference for what is read.
@@ -25,6 +26,22 @@ The Repology side of the configuration is in
 | `maintainer`             | `TERMUX_PKG_MAINTAINER`                 |                               |
 | `package_*_url`, `package_patch_*urls` | derived from the git tree | Links shown on repology.org   |
 | `auto_updated`           | `TERMUX_PKG_AUTO_UPDATE`                |                               |
+
+### Subpackages
+
+Every `<name>.subpackage.sh` file gets its own entry, listed after its parent.
+Subpackages ending in `-static`, `-data`, `-doc` or `-docs` are skipped by
+default. Set `TERMUX_SUBPKG_GENERATE_REPOLOGY_METADATA` to `true` or `false` in
+a `.subpackage.sh` file to override this for a single subpackage.
+`name` is taken from the file name, `description` from
+`TERMUX_SUBPKG_DESCRIPTION` and `depends` from `TERMUX_SUBPKG_DEPENDS`, with the
+parent added according to `TERMUX_SUBPKG_DEPEND_ON_PARENT`. The recipe links
+point to the `.subpackage.sh` file and the other fields are inherited from the
+parent. Subpackages of packages with
+`TERMUX_PKG_GENERATE_REPOLOGY_METADATA=false` are omitted, as are the `-static`
+subpackages which are only created at build time.
+A subpackage is also omitted if its parent is already listed under the same name
+through `TERMUX_PKG_REPOLOGY_METADATA_NAME`.
 
 ### Category
 
