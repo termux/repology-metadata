@@ -20,8 +20,13 @@ jobs:
           --filter=blob:none \
           --single-branch  \
           --no-tags \
+          --no-checkout \
           https://github.com/termux/termux-packages.git \
           /tmp/repos/termux-packages
+        cd /tmp/repos/termux-packages
+        git sparse-checkout init --no-cone
+        git sparse-checkout set '/repo.json' '/scripts/properties.sh' '/*/*/build.sh'
+        git checkout
     - name: Generate packages.json
       run: |
         export TERMUX_SCRIPTDIR=/tmp/repos/termux-packages
