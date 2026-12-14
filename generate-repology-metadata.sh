@@ -148,7 +148,7 @@ check_package() {
 	fi
 	print_json_element "maintainer" "$TERMUX_PKG_MAINTAINER"
 
-	local _COMMIT=$(git log -n1 --format=%h .)
+	local _COMMIT="${pkg_commits["$pkg"]}"
 	local build_sh_full_name="$path/build.sh"
 
 	print_json_element "package_sources_url" "${repo_url}/tree/${_COMMIT}/${build_sh_full_name%/*}"
@@ -200,6 +200,32 @@ for patch in $(git ls-files --full-name "*.patch" "*.patch32" "*.patch64" "*.pat
 		break
 	done
 done
+
+declare -A pkg_commits
+while IFS=' ' read -r pkg commit; do
+	pkg_commits["$pkg"]="$commit"
+done < <(
+	git log --no-renames --name-only --format="COMMIT %h" -- ${repo_paths[@]} | \
+	awk -v repos="${repo_paths[*]}" '
+		BEGIN {
+			n = split(repos, r, /[[:space:]]+/)
+			for (i = 1; i <= n; i++) valid_repo[r[i]] = 1
+		}
+		/^COMMIT / {
+			c = $2
+			next
+		}
+		NF {
+			if (split($0, a, "/") >= 3 && (a[1] in valid_repo)) {
+				p = a[2]
+				if (!(p in seen)) {
+					seen[p] = 1
+					print p, c
+				}
+			}
+		}
+	'
+)
 
 for repo_path in ${repo_paths[@]}; do
 	package_paths=($repo_path/*)
