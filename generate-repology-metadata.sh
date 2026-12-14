@@ -24,9 +24,9 @@ set -e
 TERMUX_PACKAGES_DIR=$(realpath $1)
 export TERMUX_ARCH=aarch64
 export TERMUX_ARCH_BITS=64
-. $TERMUX_PACKAGES_DIR/scripts/properties.sh
 
 pushd $TERMUX_PACKAGES_DIR > /dev/null
+. $TERMUX_PACKAGES_DIR/scripts/properties.sh
 repo_url="$(git config --get remote.origin.url)"
 popd > /dev/null
 
@@ -194,7 +194,7 @@ done
 for repo_path in ${repo_paths[@]}; do
 	package_paths=($TERMUX_PACKAGES_DIR/$repo_path/*)
 	for package_path in "${package_paths[@]}"; do
-		[[ $'\n'"$exclude_pkgs"$'\n' == *$'\n'"${package_path##*/}"$'\n'* ]] && continue
+		[[ -n "${excluded_map["${package_path##*/}"]}" ]] && continue
 		if [[ "$FIRST" == "yes" ]]; then
 			FIRST=no
 		else
