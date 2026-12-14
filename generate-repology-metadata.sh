@@ -157,7 +157,7 @@ check_package() {
 
 	declare -a package_patch_urls=()
 	declare -a package_patch_raw_urls=()
-	for p in $(git ls-files --full-name "*.patch" "*.patch32" "*.patch64" "*.patch.beforehostbuild" "*.diff"); do
+	for p in ${patches["$pkg"]}; do
 		package_patch_urls+=("$repo_url/blob/${_COMMIT}/$p")
 		package_patch_raw_urls+=("$repo_raw_url/${_COMMIT}/$p")
 	done
@@ -188,6 +188,17 @@ exclude_pkgs=$'\n'"$(env -C $TERMUX_PACKAGES_DIR grep -rlE '^TERMUX_PKG_GENERATE
 declare -A excluded_map
 for pkg in $exclude_pkgs; do
 	excluded_map["$pkg"]=1
+done
+
+declare -A patches
+for patch in $(git ls-files --full-name "*.patch" "*.patch32" "*.patch64" "*.patch.beforehostbuild" "*.diff"); do
+	for repo_path in ${repo_paths[@]}; do
+		[[ "$patch" == "$repo_path/"* ]] || continue
+		package_rel_path=${patch#"$repo_path"/}
+		package_name=${package_rel_path%%/*}
+		patches["$package_name"]+="$patch "
+		break
+	done
 done
 
 for repo_path in ${repo_paths[@]}; do
