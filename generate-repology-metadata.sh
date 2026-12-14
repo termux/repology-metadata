@@ -25,10 +25,9 @@ TERMUX_PACKAGES_DIR=$(realpath $1)
 export TERMUX_ARCH=aarch64
 export TERMUX_ARCH_BITS=64
 
-pushd $TERMUX_PACKAGES_DIR > /dev/null
+cd $TERMUX_PACKAGES_DIR
 . $TERMUX_PACKAGES_DIR/scripts/properties.sh
 repo_url="$(git config --get remote.origin.url)"
-popd > /dev/null
 
 # Convert to normal https url if it starts with git@
 if [ "${repo_url:0:4}" == "git@" ]; then
@@ -150,7 +149,7 @@ check_package() {
 	print_json_element "maintainer" "$TERMUX_PKG_MAINTAINER"
 
 	local _COMMIT=$(git log -n1 --format=%h .)
-	local build_sh_full_name=$(git ls-files --full-name build.sh)
+	local build_sh_full_name="$path/build.sh"
 
 	print_json_element "package_sources_url" "${repo_url}/tree/${_COMMIT}/${build_sh_full_name%/*}"
 	print_json_element "package_recipe_url" "${repo_url}/blob/${_COMMIT}/${build_sh_full_name}"
@@ -192,7 +191,7 @@ for pkg in $exclude_pkgs; do
 done
 
 for repo_path in ${repo_paths[@]}; do
-	package_paths=($TERMUX_PACKAGES_DIR/$repo_path/*)
+	package_paths=($repo_path/*)
 	for package_path in "${package_paths[@]}"; do
 		[[ -n "${excluded_map["${package_path##*/}"]}" ]] && continue
 		if [[ "$FIRST" == "yes" ]]; then
