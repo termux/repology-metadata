@@ -15,6 +15,9 @@ jobs:
       run: |
         # GitHub Action runners don't mount /tmp as tmpfs
         mkdir -p /dev/shm/tmp/repos
+        # Git config to make clones faster
+        git config --global core.fsync=0
+        git config --global core.gc=0
         # We are doing a full clone because we are extracting the commit ids of
         # the last commit where the patch files and build.sh were changed
         git clone \
