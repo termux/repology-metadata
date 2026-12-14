@@ -85,7 +85,7 @@ print_json_array() {
 
 	local first=true
 	for element in $values; do
-		if $first; then
+		if [[ "$first" == "true" ]]; then
 			first=false
 		else
 			echo ","
@@ -100,7 +100,7 @@ print_json_array() {
 
 print_trailing_comma() {
 	print_comma="$1" # boolean, determines whether or not to print trailing ","
-	if $print_comma; then
+	if [[ "$print_comma" != "false" ]] ; then
 		echo ","
 	else
 		echo ""
@@ -131,12 +131,18 @@ check_package() {
 		print_json_element "category" "$TERMUX_PKG_REPOLOGY_METADATA_CATEGORY"
 	fi
 
-	# sed groups does (respectively):
-        #   Remove (optional) versioning, as in TERMUX_PKG_DEPENDS="libfoo (>= 1.0)"
-        #   Only print first option in case of "or", as in TERMUX_PKG_DEPENDS="openssh | dropbear"
-        #   Replace comma with space
-	print_json_array   "depends" "$(sed -e 's@([^)]*)@@g' -e 's@|[^,$]*@,@g' -e 's@ *, *@\n@g' <<<$TERMUX_PKG_DEPENDS | \
-		grep -Fvx "$exclude_pkgs" | xargs)"
+	declare -a depends=()
+	if [[ -n "$TERMUX_PKG_DEPENDS" ]] ; then
+		while IFS= read -r -d ',' dep; do
+			dep="${dep//|*/}"  # Only obtain the first option in case of "or" as inn "openssh | dropbear"
+			dep="${dep%%(*}"   # Strip optional versioning  as in "openssh (>= 3.0.0)"
+			dep="${dep// /}"   # Strip the spaces caused by splitting on comma
+			if [[ -n "$dep" && -z ${excluded_map["$dep"]} ]]; then
+				depends+=("$dep")
+			fi
+		done <<< "${TERMUX_PKG_DEPENDS},"
+	fi
+	print_json_array "depends" "${depends[*]}"
 
 	if [ "$TERMUX_PKG_SRCURL" != "" ]; then
 		print_json_element "srcurl" "$TERMUX_PKG_SRCURL"
@@ -146,12 +152,19 @@ check_package() {
 	local _COMMIT=$(git log -n1 --format=%h .)
 	local build_sh_full_name=$(git ls-files --full-name build.sh)
 
-	print_json_element "package_sources_url" "${repo_url}/tree/${_COMMIT}/$(dirname ${build_sh_full_name})"
+	print_json_element "package_sources_url" "${repo_url}/tree/${_COMMIT}/${build_sh_full_name%/*}"
 	print_json_element "package_recipe_url" "${repo_url}/blob/${_COMMIT}/${build_sh_full_name}"
 	print_json_element "package_recipe_url_raw" "${repo_raw_url}/${_COMMIT}/${build_sh_full_name}"
-	local patches=$(git ls-files --full-name "*.patch" "*.patch32" "*.patch64" "*.patch.beforehostbuild" "*.diff")
-	print_json_array "package_patch_urls" "$(for p in $patches; do echo $repo_url/blob/${_COMMIT}/$p; done)"
-	print_json_array "package_patch_raw_urls" "$(for p in $patches; do echo $repo_raw_url/${_COMMIT}/$p; done)"
+
+	declare -a package_patch_urls=()
+	declare -a package_patch_raw_urls=()
+	for p in $(git ls-files --full-name "*.patch" "*.patch32" "*.patch64" "*.patch.beforehostbuild" "*.diff"); do
+		package_patch_urls+=("$repo_url/blob/${_COMMIT}/$p")
+		package_patch_raw_urls+=("$repo_raw_url/${_COMMIT}/$p")
+	done
+
+	print_json_array "package_patch_urls" "${package_patch_urls[*]}"
+	print_json_array "package_patch_raw_urls" "${package_patch_raw_urls[*]}"
 	# last printed entry needs to have "false" as third argument to avoid trailing ","
 	print_json_element_special "auto_updated" "$TERMUX_PKG_AUTO_UPDATE" false
 
@@ -173,11 +186,16 @@ repo_paths=$(jq --raw-output 'del(.pkg_format) | keys | .[]' $TERMUX_PACKAGES_DI
 exclude_pkgs=$'\n'"$(env -C $TERMUX_PACKAGES_DIR grep -rlE '^TERMUX_PKG_GENERATE_REPOLOGY_METADATA=false$' ${repo_paths[@]} --include=build.sh | \
 	sed -E 's@.*/([^/]+)/build\.sh@\1@')"$'\n'
 
+declare -A excluded_map
+for pkg in $exclude_pkgs; do
+	excluded_map["$pkg"]=1
+done
+
 for repo_path in ${repo_paths[@]}; do
 	package_paths=($TERMUX_PACKAGES_DIR/$repo_path/*)
 	for package_path in "${package_paths[@]}"; do
 		[[ $'\n'"$exclude_pkgs"$'\n' == *$'\n'"${package_path##*/}"$'\n'* ]] && continue
-		if [ "$FIRST" = "yes" ]; then
+		if [[ "$FIRST" == "yes" ]]; then
 			FIRST=no
 		else
 			echo ","
