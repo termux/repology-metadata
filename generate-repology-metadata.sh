@@ -112,13 +112,12 @@ check_package() {
 	set +e
 
 	local path=$1
-	pushd $path > /dev/null
 	local pkg=${path##*/}
 
 	TERMUX_PKG_MAINTAINER="Termux members @termux"
 	TERMUX_PKG_API_LEVEL=24
 	TERMUX_PKG_AUTO_UPDATE=false
-	. build.sh
+	. "$path/build.sh"
 
 	echo "  {"
 	print_json_element "name" "${TERMUX_PKG_REPOLOGY_METADATA_NAME:-${pkg}}"
@@ -168,8 +167,6 @@ check_package() {
 	print_json_element_special "auto_updated" "$TERMUX_PKG_AUTO_UPDATE" false
 
 	echo -n "  }"
-
-	popd > /dev/null
 }
 
 if [ $# -eq 0 ]; then
