@@ -13,11 +13,7 @@ jobs:
         token: ${{ secrets.GITHUB_TOKEN }}
     - name: Clone termux-packages
       run: |
-        # GitHub Action runners don't mount /tmp as tmpfs
-        mkdir -p /dev/shm/tmp/repos
-        # Git config to make clones faster
-        git config --global core.fsync 0
-        git config --global core.gc 0
+        mkdir -p /tmp/repos
         # We are doing a full clone because we are extracting the commit ids of
         # the last commit where the patch files and build.sh were changed
         git clone \
@@ -26,15 +22,15 @@ jobs:
           --no-tags \
           --no-checkout \
           https://github.com/termux/termux-packages.git \
-          /dev/shm/tmp/repos/termux-packages
-        cd /dev/shm/tmp/repos/termux-packages
+          /tmp/repos/termux-packages
+        cd /tmp/repos/termux-packages
         git sparse-checkout init --no-cone
         git sparse-checkout set '/repo.json' '/scripts/properties.sh' '/*/*/build.sh'
         git checkout
     - name: Generate packages.json
       run: |
-        export TERMUX_SCRIPTDIR=/dev/shm/tmp/repos/termux-packages
-        bash ./generate-repology-metadata.sh /dev/shm/tmp/repos/termux-packages > ./packages.json
+        export TERMUX_SCRIPTDIR=/tmp/repos/termux-packages
+        bash ./generate-repology-metadata.sh /tmp/repos/termux-packages > ./packages.json
 
         if ! jq . ./packages.json > /dev/null; then
           echo "Error: invalid packages.json" > /dev/stderr
