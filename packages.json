@@ -2062,27 +2062,27 @@
   },
   {
     "name": "awscli",
-    "version": "2.44.8",
+    "version": "2.44.9",
     "description": "Universal Command Line Interface for Amazon Web Services",
     "homepage": "https://aws.amazon.com/cli",
     "depends": [
       "libandroid-support",
       "mandoc"
     ],
-    "srcurl": "https://github.com/aws/aws-cli/archive/refs/tags/2.44.8.tar.gz",
+    "srcurl": "https://github.com/aws/aws-cli/archive/refs/tags/2.44.9.tar.gz",
     "maintainer": "@termux",
-    "package_sources_url": "https://github.com/termux/termux-packages/tree/37b0127e47/packages/awscli",
-    "package_recipe_url": "https://github.com/termux/termux-packages/blob/37b0127e47/packages/awscli/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/37b0127e47/packages/awscli/build.sh",
+    "package_sources_url": "https://github.com/termux/termux-packages/tree/96a351ba43/packages/awscli",
+    "package_recipe_url": "https://github.com/termux/termux-packages/blob/96a351ba43/packages/awscli/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/96a351ba43/packages/awscli/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux/termux-packages/blob/37b0127e47/packages/awscli/bump-pyinstaller-6_21.patch",
-      "https://github.com/termux/termux-packages/blob/37b0127e47/packages/awscli/remove-aosp-dlls.patch",
-      "https://github.com/termux/termux-packages/blob/37b0127e47/packages/awscli/remove-no-build-isolation.patch"
+      "https://github.com/termux/termux-packages/blob/96a351ba43/packages/awscli/bump-pyinstaller-6_21.patch",
+      "https://github.com/termux/termux-packages/blob/96a351ba43/packages/awscli/remove-aosp-dlls.patch",
+      "https://github.com/termux/termux-packages/blob/96a351ba43/packages/awscli/remove-no-build-isolation.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux/termux-packages/37b0127e47/packages/awscli/bump-pyinstaller-6_21.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/37b0127e47/packages/awscli/remove-aosp-dlls.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/37b0127e47/packages/awscli/remove-no-build-isolation.patch"
+      "https://raw.githubusercontent.com/termux/termux-packages/96a351ba43/packages/awscli/bump-pyinstaller-6_21.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/96a351ba43/packages/awscli/remove-aosp-dlls.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/96a351ba43/packages/awscli/remove-no-build-isolation.patch"
     ],
     "auto_updated": true
   },
@@ -7564,23 +7564,26 @@
   },
   {
     "name": "doxygen",
-    "version": "1.18.0",
+    "version": "1.19.0",
     "description": "A documentation system for C++, C, Java, IDL and PHP",
     "homepage": "http://www.doxygen.org",
     "depends": [
+      "fmt",
       "libc++",
-      "libiconv"
+      "libiconv",
+      "libspdlog",
+      "libsqlite"
     ],
-    "srcurl": "https://github.com/doxygen/doxygen/archive/refs/tags/Release_1_18_0.tar.gz",
+    "srcurl": "https://github.com/doxygen/doxygen/archive/refs/tags/Release_1_19_0.tar.gz",
     "maintainer": "@termux",
-    "package_sources_url": "https://github.com/termux/termux-packages/tree/6335a1ab4f/packages/doxygen",
-    "package_recipe_url": "https://github.com/termux/termux-packages/blob/6335a1ab4f/packages/doxygen/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/6335a1ab4f/packages/doxygen/build.sh",
+    "package_sources_url": "https://github.com/termux/termux-packages/tree/9a442fff54/packages/doxygen",
+    "package_recipe_url": "https://github.com/termux/termux-packages/blob/9a442fff54/packages/doxygen/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/9a442fff54/packages/doxygen/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux/termux-packages/blob/6335a1ab4f/packages/doxygen/0001-disable-ipo.patch"
+      "https://github.com/termux/termux-packages/blob/9a442fff54/packages/doxygen/0001-disable-ipo.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux/termux-packages/6335a1ab4f/packages/doxygen/0001-disable-ipo.patch"
+      "https://raw.githubusercontent.com/termux/termux-packages/9a442fff54/packages/doxygen/0001-disable-ipo.patch"
     ],
     "auto_updated": true
   },
@@ -9549,15 +9552,15 @@
   },
   {
     "name": "flyctl",
-    "version": "0.5.42",
+    "version": "0.5.43",
     "description": "Command line tools for fly.io services",
     "homepage": "https://fly.io",
     "depends": [],
-    "srcurl": "https://github.com/superfly/flyctl/archive/refs/tags/v0.5.42.tar.gz",
+    "srcurl": "https://github.com/superfly/flyctl/archive/refs/tags/v0.5.43.tar.gz",
     "maintainer": "Yaksh Bariya <thunder-coding@termux.dev>",
-    "package_sources_url": "https://github.com/termux/termux-packages/tree/177a7b6350/packages/flyctl",
-    "package_recipe_url": "https://github.com/termux/termux-packages/blob/177a7b6350/packages/flyctl/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/177a7b6350/packages/flyctl/build.sh",
+    "package_sources_url": "https://github.com/termux/termux-packages/tree/5d5da95fab/packages/flyctl",
+    "package_recipe_url": "https://github.com/termux/termux-packages/blob/5d5da95fab/packages/flyctl/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/5d5da95fab/packages/flyctl/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": true
@@ -12422,16 +12425,16 @@
   },
   {
     "name": "gotests",
-    "version": "1.10.0",
+    "version": "1.10.1",
     "description": "Generates Go tests from your source code",
     "homepage": "https://github.com/cweill/gotests",
     "category": "Development",
     "depends": [],
-    "srcurl": "https://github.com/cweill/gotests/archive/refs/tags/v1.10.0.tar.gz",
+    "srcurl": "https://github.com/cweill/gotests/archive/refs/tags/v1.10.1.tar.gz",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux/termux-packages/tree/d72b968cd4/packages/gotests",
-    "package_recipe_url": "https://github.com/termux/termux-packages/blob/d72b968cd4/packages/gotests/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/d72b968cd4/packages/gotests/build.sh",
+    "package_sources_url": "https://github.com/termux/termux-packages/tree/a6cf26836e/packages/gotests",
+    "package_recipe_url": "https://github.com/termux/termux-packages/blob/a6cf26836e/packages/gotests/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/a6cf26836e/packages/gotests/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": true
@@ -15285,7 +15288,7 @@
   },
   {
     "name": "jbig2enc",
-    "version": "1:0.32",
+    "version": "1:0.33",
     "description": "An encoder for JBIG2",
     "homepage": "https://github.com/agl/jbig2enc",
     "depends": [
@@ -15299,18 +15302,18 @@
       "python",
       "zlib"
     ],
-    "srcurl": "https://github.com/agl/jbig2enc/archive/refs/tags/0.32.tar.gz",
+    "srcurl": "https://github.com/agl/jbig2enc/archive/refs/tags/0.33.tar.gz",
     "maintainer": "@termux",
-    "package_sources_url": "https://github.com/termux/termux-packages/tree/c65d116a64/packages/jbig2enc",
-    "package_recipe_url": "https://github.com/termux/termux-packages/blob/c65d116a64/packages/jbig2enc/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/c65d116a64/packages/jbig2enc/build.sh",
+    "package_sources_url": "https://github.com/termux/termux-packages/tree/82589d5c47/packages/jbig2enc",
+    "package_recipe_url": "https://github.com/termux/termux-packages/blob/82589d5c47/packages/jbig2enc/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/82589d5c47/packages/jbig2enc/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux/termux-packages/blob/c65d116a64/packages/jbig2enc/configure.ac.patch",
-      "https://github.com/termux/termux-packages/blob/c65d116a64/packages/jbig2enc/src-Makefile.am.patch"
+      "https://github.com/termux/termux-packages/blob/82589d5c47/packages/jbig2enc/configure.ac.patch",
+      "https://github.com/termux/termux-packages/blob/82589d5c47/packages/jbig2enc/src-Makefile.am.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux/termux-packages/c65d116a64/packages/jbig2enc/configure.ac.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/c65d116a64/packages/jbig2enc/src-Makefile.am.patch"
+      "https://raw.githubusercontent.com/termux/termux-packages/82589d5c47/packages/jbig2enc/configure.ac.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/82589d5c47/packages/jbig2enc/src-Makefile.am.patch"
     ],
     "auto_updated": true
   },
@@ -20211,17 +20214,17 @@
   },
   {
     "name": "libksba",
-    "version": "1.9.2",
+    "version": "1.9.3",
     "description": "Library for using X.509 certificates and CMS (Cryptographic Message Syntax) easily accessible",
     "homepage": "https://gnupg.org/related_software/libksba/",
     "depends": [
       "libgpg-error"
     ],
-    "srcurl": "https://www.gnupg.org/ftp/gcrypt/libksba/libksba-1.9.2.tar.bz2",
+    "srcurl": "https://www.gnupg.org/ftp/gcrypt/libksba/libksba-1.9.3.tar.bz2",
     "maintainer": "@termux",
-    "package_sources_url": "https://github.com/termux/termux-packages/tree/30c4397151/packages/libksba",
-    "package_recipe_url": "https://github.com/termux/termux-packages/blob/30c4397151/packages/libksba/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/30c4397151/packages/libksba/build.sh",
+    "package_sources_url": "https://github.com/termux/termux-packages/tree/1f4c148c85/packages/libksba",
+    "package_recipe_url": "https://github.com/termux/termux-packages/blob/1f4c148c85/packages/libksba/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/1f4c148c85/packages/libksba/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": true
@@ -27051,7 +27054,7 @@
   },
   {
     "name": "lux-cli",
-    "version": "0.55.12",
+    "version": "0.55.13",
     "description": "A package manager for Lua, similar to luarocks",
     "homepage": "https://lux.lumen-labs.org",
     "depends": [
@@ -27063,11 +27066,11 @@
       "openssl",
       "xz-utils"
     ],
-    "srcurl": "https://github.com/lumen-oss/lux/archive/refs/tags/v0.55.12.tar.gz",
+    "srcurl": "https://github.com/lumen-oss/lux/archive/refs/tags/v0.55.13.tar.gz",
     "maintainer": "@termux",
-    "package_sources_url": "https://github.com/termux/termux-packages/tree/59401c1510/packages/lux-cli",
-    "package_recipe_url": "https://github.com/termux/termux-packages/blob/59401c1510/packages/lux-cli/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/59401c1510/packages/lux-cli/build.sh",
+    "package_sources_url": "https://github.com/termux/termux-packages/tree/57aa95b487/packages/lux-cli",
+    "package_recipe_url": "https://github.com/termux/termux-packages/blob/57aa95b487/packages/lux-cli/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/57aa95b487/packages/lux-cli/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": true
@@ -27844,7 +27847,7 @@
   },
   {
     "name": "maturin",
-    "version": "1.17.2",
+    "version": "1.17.3",
     "description": "Build and publish Rust crates (pyo3, cffi, uniffi bindings) as Python packages",
     "homepage": "https://maturin.rs/",
     "category": "Development",
@@ -27853,11 +27856,11 @@
       "python",
       "rust"
     ],
-    "srcurl": "https://github.com/PyO3/maturin/archive/refs/tags/v1.17.2.tar.gz",
+    "srcurl": "https://github.com/PyO3/maturin/archive/refs/tags/v1.17.3.tar.gz",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux/termux-packages/tree/26897ebd2b/packages/maturin",
-    "package_recipe_url": "https://github.com/termux/termux-packages/blob/26897ebd2b/packages/maturin/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/26897ebd2b/packages/maturin/build.sh",
+    "package_sources_url": "https://github.com/termux/termux-packages/tree/84c70fed28/packages/maturin",
+    "package_recipe_url": "https://github.com/termux/termux-packages/blob/84c70fed28/packages/maturin/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/84c70fed28/packages/maturin/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": true
@@ -39304,7 +39307,7 @@
   },
   {
     "name": "rsync",
-    "version": "3.5.2",
+    "version": "3.5.3",
     "description": "Fast incremental file transfer utility",
     "homepage": "https://rsync.samba.org/",
     "depends": [
@@ -39319,18 +39322,18 @@
       "zlib",
       "zstd"
     ],
-    "srcurl": "https://rsync.samba.org/ftp/rsync/src/rsync-3.5.2.tar.gz",
+    "srcurl": "https://rsync.samba.org/ftp/rsync/src/rsync-3.5.3.tar.gz",
     "maintainer": "Joshua Kahn <tom@termux.dev>",
-    "package_sources_url": "https://github.com/termux/termux-packages/tree/ab4e759d4b/packages/rsync",
-    "package_recipe_url": "https://github.com/termux/termux-packages/blob/ab4e759d4b/packages/rsync/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/ab4e759d4b/packages/rsync/build.sh",
+    "package_sources_url": "https://github.com/termux/termux-packages/tree/b2043d68ed/packages/rsync",
+    "package_recipe_url": "https://github.com/termux/termux-packages/blob/b2043d68ed/packages/rsync/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/b2043d68ed/packages/rsync/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux/termux-packages/blob/ab4e759d4b/packages/rsync/rsync-3.1.3_lib_getpass.c.patch",
-      "https://github.com/termux/termux-packages/blob/ab4e759d4b/packages/rsync/rsync.h.patch"
+      "https://github.com/termux/termux-packages/blob/b2043d68ed/packages/rsync/rsync-3.1.3_lib_getpass.c.patch",
+      "https://github.com/termux/termux-packages/blob/b2043d68ed/packages/rsync/rsync.h.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux/termux-packages/ab4e759d4b/packages/rsync/rsync-3.1.3_lib_getpass.c.patch",
-      "https://raw.githubusercontent.com/termux/termux-packages/ab4e759d4b/packages/rsync/rsync.h.patch"
+      "https://raw.githubusercontent.com/termux/termux-packages/b2043d68ed/packages/rsync/rsync-3.1.3_lib_getpass.c.patch",
+      "https://raw.githubusercontent.com/termux/termux-packages/b2043d68ed/packages/rsync/rsync.h.patch"
     ],
     "auto_updated": true
   },
@@ -46890,7 +46893,7 @@
   },
   {
     "name": "vtm",
-    "version": "2026.12.28",
+    "version": "2026.12.29",
     "description": "Terminal multiplexer with TUI window manager and multi-party session sharing",
     "homepage": "https://github.com/directvt/vtm",
     "depends": [
@@ -46900,11 +46903,11 @@
       "lua54",
       "lunasvg"
     ],
-    "srcurl": "https://github.com/directvt/vtm/archive/refs/tags/v2026.12.28.tar.gz",
+    "srcurl": "https://github.com/directvt/vtm/archive/refs/tags/v2026.12.29.tar.gz",
     "maintainer": "@termux",
-    "package_sources_url": "https://github.com/termux/termux-packages/tree/c74bcb07bb/packages/vtm",
-    "package_recipe_url": "https://github.com/termux/termux-packages/blob/c74bcb07bb/packages/vtm/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/c74bcb07bb/packages/vtm/build.sh",
+    "package_sources_url": "https://github.com/termux/termux-packages/tree/6357e7b435/packages/vtm",
+    "package_recipe_url": "https://github.com/termux/termux-packages/blob/6357e7b435/packages/vtm/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/6357e7b435/packages/vtm/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": true
@@ -48014,7 +48017,7 @@
   },
   {
     "name": "xmlsec",
-    "version": "1.3.13",
+    "version": "1.3.14",
     "description": "XML Security Library",
     "homepage": "https://www.aleksey.com/xmlsec/",
     "depends": [
@@ -48025,11 +48028,11 @@
       "libxslt",
       "openssl"
     ],
-    "srcurl": "https://github.com/lsh123/xmlsec/archive/refs/tags/1.3.13.tar.gz",
+    "srcurl": "https://github.com/lsh123/xmlsec/archive/refs/tags/1.3.14.tar.gz",
     "maintainer": "@termux",
-    "package_sources_url": "https://github.com/termux/termux-packages/tree/7e6ee0d49a/packages/xmlsec",
-    "package_recipe_url": "https://github.com/termux/termux-packages/blob/7e6ee0d49a/packages/xmlsec/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/7e6ee0d49a/packages/xmlsec/build.sh",
+    "package_sources_url": "https://github.com/termux/termux-packages/tree/c9a7e29b3e/packages/xmlsec",
+    "package_recipe_url": "https://github.com/termux/termux-packages/blob/c9a7e29b3e/packages/xmlsec/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux/termux-packages/c9a7e29b3e/packages/xmlsec/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": true
